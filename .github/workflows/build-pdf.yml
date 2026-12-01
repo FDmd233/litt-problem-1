@@ -1,32 +1,67 @@
-name: publish-pdf
+name: Build and verify research preprints
 on:
   push:
-    branches: [main]
-    paths:
-      - paper/main.tex
-      - Makefile
-      - .github/workflows/build-pdf.yml
   workflow_dispatch:
 permissions:
   contents: write
+concurrency:
+  group: research-preprint-build-\${{ github.ref }}
+  cancel-in-progress: true
 jobs:
   build:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - name: Install TeX Live
-        run: sudo apt-get update -qq && sudo apt-get install -y -qq latexmk texlive-latex-recommended texlive-latex-extra texlive-fonts-recommended
-      - name: Generate PDF and manifest
+      - name: Install TeX and PDF inspection tools
+        run: sudo apt-get update -qq && sudo apt-get install -y --no-install-recommends latexmk texlive-latex-recommended texlive-latex-extra texlive-fonts-recommended lmodern poppler-utils
+      - name: Compile both manuscripts
         run: |
+          set -eu
           make pdf
+          make liouvillian-pdf
+      - name: Check references, PDF metadata, and public-facing text
+        run: |
+          set -eu
+          for directory in paper liouvillian; do
+            test -s "$directory/main.pdf"
+            if grep -E 'There were undefined references|Citation .* undefined|Reference .* undefined|Undefined control sequence' "$directory/main.log"; then
+              echo "Unresolved LaTeX references or commands in $directory/main.tex"
+              exit 1
+            fi
+            pdfinfo "$directory/main.pdf" | grep -E 'Pages:|Page size:|PDF version:'
+            pdftotext "$directory/main.pdf" "/tmp/\${directory}-paper.txt"
+          done
+          if grep -Ei 'not a submission-ready manuscript|should not be submitted to ANT|ANT submission checklist|MSP.*policy' /tmp/liouvillian-paper.txt; then
+            echo "Internal editorial or policy text leaked into the public manuscript"
+            exit 1
+          fi
+      - name: Render every manuscript page for visual review
+        run: |
+          set -eu
+          mkdir -p .ci-visual-qa/paper .ci-visual-qa/liouvillian
+          pdftoppm -png -r 110 paper/main.pdf .ci-visual-qa/paper/page
+          pdftoppm -png -r 110 liouvillian/main.pdf .ci-visual-qa/liouvillian/page
+      - uses: actions/upload-artifact@v4
+        with:
+          name: research-preprints-visual-qa
+          path: |
+            paper/main.pdf
+            liouvillian/main.pdf
+            .ci-visual-qa/**/*.png
+          if-no-files-found: error
+      - name: Clean, regenerate the repository manifest, and verify
+        run: |
+          set -eu
+          rm -rf .ci-visual-qa
           make clean
           make checksums
-      - name: Commit generated PDF and manifest
+          make verify
+      - name: Commit generated PDFs and checksums
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add paper/main.pdf SHA256SUMS
+          git add paper/main.pdf liouvillian/main.pdf SHA256SUMS
           if ! git diff --cached --quiet; then
-            git commit -m "build: refresh preprint PDF and SHA-256 manifest [skip ci]"
+            git commit -m "build: refresh research PDFs and SHA-256 manifest [skip ci]"
             git push
           fi
