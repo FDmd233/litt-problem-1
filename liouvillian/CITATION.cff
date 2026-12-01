@@ -4,8 +4,8 @@ title: "Arithmetic Rigidity of Liouvillian Differential Germs"
 authors:
   - family-names: He
     given-names: Zhijie
-version: 0.2.0
-date-released: 2026-12-01
+version: 0.2.1
+date-released: 2026-12-02
 repository-code: "https://github.com/FDmd233/litt-problem-1"
 abstract: >-
   We prove the finite-denominator implication of Litt Problem 1 for
