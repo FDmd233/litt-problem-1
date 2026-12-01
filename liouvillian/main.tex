@@ -149,7 +149,11 @@ We have found $c\in L\setminus N$ satisfying an affine equation over $N$. Repeat
 \end{proof}
 
 \begin{remark}
-The algebraic-closure hypotheses in Lemma~\ref{lem:witness} are substantive. In particular, the disconnected example of \cite[Remark~4.5]{KRS} shows that an arbitrary intermediate field of a Liouvillian Picard--Vessiot extension need not itself contain a nontrivial first-order linear solution over the base. Our lemma concerns its algebraic closure over an algebraically closed base. The proof does not express arbitrary elements of a compositum as finite sums of products; linear disjointness alone would not justify such an expression. Instead it uses Puiseux expansions and a finite-rank coefficient argument.
+The algebraic-closure hypotheses in Lemma~\ref{lem:witness} are substantive. In the example of \cite[Remark~4.5]{KRS}, with $k_0=\C(x)$ and $h=e^{\sqrt{x}}+e^{-\sqrt{x}}$, the intermediate field $k_0\langle h\rangle$ has no nontrivial first-order linear element over $k_0$. After replacing the base by its algebraic closure $k=\overline{\C(x)}$, however, the algebraic closure of $k\langle h\rangle$ contains $u=e^{\sqrt{x}}$, since $u$ is a root of $U^2-hU+1$, and
+\[
+u'=\frac{1}{2\sqrt{x}}u
+\]
+is affine over $k$. Thus the disconnected example does not contradict our lemma; it explains why the algebraic closures in its hypotheses matter. The proof does not express arbitrary elements of a compositum as finite sums of products; linear disjointness alone would not justify such an expression. Instead it uses Puiseux expansions and a finite-rank coefficient argument.
 \end{remark}
 
 \section{The arithmetic field of germs}
