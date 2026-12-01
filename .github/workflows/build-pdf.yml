@@ -5,7 +5,7 @@ on:
 permissions:
   contents: write
 concurrency:
-  group: research-preprint-build-\${{ github.ref }}
+  group: research-preprint-build-${{ github.ref }}
   cancel-in-progress: true
 jobs:
   build:
@@ -29,7 +29,7 @@ jobs:
               exit 1
             fi
             pdfinfo "$directory/main.pdf" | grep -E 'Pages:|Page size:|PDF version:'
-            pdftotext "$directory/main.pdf" "/tmp/\${directory}-paper.txt"
+            pdftotext "$directory/main.pdf" "/tmp/${directory}-paper.txt"
           done
           if grep -Ei 'not a submission-ready manuscript|should not be submitted to ANT|ANT submission checklist|MSP.*policy' /tmp/liouvillian-paper.txt; then
             echo "Internal editorial or policy text leaked into the public manuscript"
