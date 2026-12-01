@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "If you use this research draft, please cite it as a work in progress."
+title: "Arithmetic Rigidity of Liouvillian Differential Germs"
+authors:
+  - family-names: He
+    given-names: Zhijie
+version: 0.2.0
+date-released: 2026-12-01
+repository-code: "https://github.com/FDmd233/litt-problem-1"
+abstract: >-
+  A research draft on the finite-denominator implication of the Lam-Litt
+  conjecture for Liouvillian solutions of ordinary rational differential
+  equations, together with a differential-field rigidity statement.
