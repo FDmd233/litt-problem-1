@@ -31,7 +31,7 @@ GitHub Actions compiles the manuscript, checks for unresolved references, upload
 
 ## Editorial status
 
-This is an AI-assisted research draft, not a refereed or submission-ready paper. AI materially shaped the mathematical statements, proofs, literature triage, and exposition. The current version should not be submitted to ANT as it stands: MSP's current policy says that papers largely created by AI may not be submitted. The author must independently verify and take responsibility for all results and undertake author-led redevelopment before any future submission. A valid individual email address is also required by ANT and has not been supplied here.
+This is an AI-assisted research draft, not a refereed or submission-ready paper. AI materially shaped the mathematical statements, proofs, literature triage, and exposition. The current version should not be submitted to ANT as it stands: MSP's current policy says that papers largely created by AI may not be submitted. A future submission would require a genuinely new, human-authored manuscript based on results the author has independently verified and can take responsibility for; merely checking or editing this AI-generated draft would not remove the policy restriction. A valid individual email address is also required by ANT and has not been supplied here.
 
 See [ANT submission guidelines](https://msp.org/ant/about/journal/submissions.html) and the [ANT submission guidelines, including the AI policy](https://msp.org/ant/about/journal/submissions.html).
 
