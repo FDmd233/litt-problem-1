@@ -1,16 +1,31 @@
 {
-  "project": "First denominator obstructions for a Painleve II family",
+  "project": "Arithmetic results for Litt Problem 1",
   "version": "0.2.0-preprint",
   "date": "2026-11-23",
   "author": "Zhijie He",
   "main_paper": "paper/main.tex",
   "main_pdf": "paper/main.pdf",
-  "scope": "A special-family result for the zero-initial Painleve II equation; not a solution of the unrestricted Lam-Litt problem.",
+  "scope": "Two distinct partial results: a complete first-obstruction classification for one zero-initial Painleve II family, and the finite-denominator implication for Liouvillian solutions of ordinary rational ODEs. Neither solves unrestricted Litt Problem 1.",
   "verification": [
     "verification/verify_pii_obstruction.py",
-    "verification/verify_prime_sieve.py"
+    "verification/verify_prime_sieve.py",
+    "verification/verify_checksums.py"
   ],
   "ai_disclosure": "AI tools assisted with exploration, exact-arithmetic checks, literature triage, and editing; no AI system is an author.",
   "repository": "https://github.com/FDmd233/litt-problem-1",
-  "additional_result": "Eventual prime congruence classification and natural density of first-obstructed primes"
+  "additional_result": "Eventual prime congruence classification and natural density of first-obstructed primes",
+  "subprojects": [
+    {
+      "title": "The First p-Adic Denominator Obstruction in a Zero-Initial Painleve II Family",
+      "source": "paper/main.tex",
+      "pdf": "paper/main.pdf",
+      "scope": "Complete first-obstruction formula and rational-parameter prime congruence classification for the specified zero-initial family."
+    },
+    {
+      "title": "Arithmetic Rigidity of Liouvillian Differential Germs",
+      "source": "liouvillian/main.tex",
+      "pdf": "liouvillian/main.pdf",
+      "scope": "Finite-denominator implication under a Liouvillian hypothesis for ordinary rational ODEs of arbitrary order."
+    }
+  ]
 }
