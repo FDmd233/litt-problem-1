@@ -76,12 +76,12 @@ $h=\sum_{j\geq j_0}h_j s^j$ with $s=t^{1/e}$, all coefficients belong to a singl
 This definition is independent of the chosen sufficiently divisible $e$ and of enlargement of $L$. Equivalently, after removing the principal part and multiplying by a fixed nonzero integer, a suitable integral rescaling of $s$ makes all coefficients algebraic integers; the series also converges at every archimedean embedding.
 
 \begin{theorem}[Differential-field rigidity]\label{thm:main}
-The set $\BB$ is an algebraically closed differential subfield of $\PP$ containing $k$. If $h\in\BB$ is Liouvillian over $k$ in a differential extension, then $h\in k$.
+The set $\BB$ is an algebraically closed differential subfield of $\PP$ containing $k$. If $h\in\BB$ is Liouvillian over either $k$ or $\C(t)$, then $h\in k$, where a Liouvillian expression over $\C(t)$ is taken in a common differential extension compatible with the germ.
 Consequently, for any $f\in\BB$,
 \[
  F=(k\langle f\rangle)^{\alg}
 \]
-has no element of $F\setminus k$ that is Liouvillian over $k$. The same conclusion holds for an element of $F$ that is Liouvillian over $\C(t)$, where the Liouvillian expression is taken in a common differential extension of $F$ and $\C(t)$ compatible with the germ.
+has no element of $F\setminus k$ that is Liouvillian over either $k$ or $\C(t)$.
 \end{theorem}
 
 This strengthens the Liouvillian statement for individual solutions: even if an ordinary integral solution is not Liouvillian, no transcendental Liouvillian function can be obtained by fixed algebraic and differential operations on it.
@@ -266,7 +266,7 @@ For any $f\in\mathcal B$, the field $(k\langle f\rangle)^{\alg}$ is contained in
 \end{proof}
 
 \begin{proof}[Proof of Theorem~\ref{thm:ode}]
-Lemma~\ref{lem:ordinary} and Theorem~\ref{thm:main} show that (2) implies algebraicity over $\Qbar(t)$. Since the coefficients of $f$ belong to $K$, this implies algebraicity over $K(t). Indeed, any polynomial relation over $\Qbar(t)$ involves only finitely many algebraic coefficients, so it is defined over a finite extension $K'/K$. The extension $K'(t)/K(t)$ is algebraic, and transitivity of algebraicity gives that $f$ is algebraic over $K(t). The implication (1) to (2) is Eisenstein's theorem; alternatively it follows from the algebraic-root argument in Lemma~\ref{lem:field}.
+Lemma~\ref{lem:ordinary} and Theorem~\ref{thm:main} show that (2) implies algebraicity over $\Qbar(t)$. Since the coefficients of $f$ belong to $K$, this implies algebraicity over $K(t). Indeed, any polynomial relation over $\Qbar(t)$ involves only finitely many algebraic coefficients, so it is defined over a finite extension $K'/K$. The extension $K'(t)/K(t)$ is algebraic, and transitivity of algebraicity gives that $f$ is algebraic over $K(t)$. The implication (1) to (2) is Eisenstein's theorem; alternatively it follows from the algebraic-root argument in Lemma~\ref{lem:field}.
 \end{proof}
 
 \begin{corollary}\label{cor:denominators}
