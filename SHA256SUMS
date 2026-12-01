@@ -1,7 +1,7 @@
 8ab1b26c28d4bdcad54cd738b4bcd18cd5888d7c7f11d0a9fecfaeaade10e325  ./.github/workflows/build-pdf.yml
 27a524cc9d5a7be0c621977a59fabf47e153f995fe49445064becf2912e875aa  ./.github/workflows/verify.yml
 df8afa1a86d64d2e0cfa3fc0231daea510746c112264a282a8adc406ed1c1c21  ./.gitignore
-f6b7e6a4d00a3892129c2800d45d0d3142905b0e83cadc8c1d1111c4d98fcfc9  ./AI_ASSISTANCE.md
+1c847133d3c93be2ed2cb413856f0138558ec3775e720ad861d5522a46eaaa6f  ./AI_ASSISTANCE.md
 5cb9e4ddefb0d0f3908cd8dbaa5b3d13521b9b8df4411bf5e8540599e462de61  ./CITATION.bib
 ca9be911820b7fc1204d7a0518c51fd95181a5438e2a116fe1cbacca7d85d3c5  ./CITATION.cff
 5dba7adcd60b51f6d96ae2eea2a316c638c445c1e5af01c7760e79b5bd55f674  ./Makefile
