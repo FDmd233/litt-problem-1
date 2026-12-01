@@ -38,21 +38,25 @@ jobs:
       - name: Render every manuscript page for visual review
         run: |
           set -eu
-          mkdir -p .ci-visual-qa/paper .ci-visual-qa/liouvillian
-          pdftoppm -png -r 110 paper/main.pdf .ci-visual-qa/paper/page
-          pdftoppm -png -r 110 liouvillian/main.pdf .ci-visual-qa/liouvillian/page
+          mkdir -p ci-visual-qa/paper ci-visual-qa/liouvillian
+          pdftoppm -png -r 110 paper/main.pdf ci-visual-qa/paper/page
+          pdftoppm -png -r 110 liouvillian/main.pdf ci-visual-qa/liouvillian/page
+          paper_pages=$(pdfinfo paper/main.pdf | awk '/^Pages:/ {print $2}')
+          liouvillian_pages=$(pdfinfo liouvillian/main.pdf | awk '/^Pages:/ {print $2}')
+          test "$(find ci-visual-qa/paper -type f -name '*.png' | wc -l)" -eq "$paper_pages"
+          test "$(find ci-visual-qa/liouvillian -type f -name '*.png' | wc -l)" -eq "$liouvillian_pages"
       - uses: actions/upload-artifact@v4
         with:
           name: research-preprints-visual-qa
           path: |
             paper/main.pdf
             liouvillian/main.pdf
-            .ci-visual-qa/**/*.png
+            ci-visual-qa/
           if-no-files-found: error
       - name: Clean, regenerate the repository manifest, and verify
         run: |
           set -eu
-          rm -rf .ci-visual-qa
+          rm -rf ci-visual-qa
           make clean
           make checksums
           make verify
