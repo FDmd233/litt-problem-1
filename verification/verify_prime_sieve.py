@@ -1,11 +1,12 @@
 #!/usr/bin/env python3
-"""Cross-check the eventual congruence criterion for the PII first obstruction.
-
-Computes the first-obstruction root condition independently in the two forms:
-(1) the product root set modulo the given prime;
-(2) a finite residue-class rule.  The infinite claim is proved in the paper.
-"""
+"""Cross-check the eventual congruence criterion for the PII first obstruction."""
+from fractions import Fraction
 from math import gcd, isqrt
+
+
+def require(condition, message):
+    if not condition:
+        raise AssertionError(message)
 
 
 def is_prime(p):
@@ -13,7 +14,7 @@ def is_prime(p):
 
 
 def direct_zero(a, b, p):
-    assert p > 3 and gcd(p, b) == 1
+    require(p > 3 and gcd(p, b) == 1, "direct_zero requires p>3 and p coprime to b")
     aa = (a * pow(b, -1, p)) % p
     r = p // 6
     return any(aa == (3 * j) % p for j in range(-r, r + 1))
@@ -21,10 +22,14 @@ def direct_zero(a, b, p):
 
 def residue_classes(a, b):
     if b < 3:
-        raise ValueError('use the special cases for b=1,2')
-    M = 3 * b
-    return {u for u in range(M) if gcd(u, M) == 1 and any((ell*u+a) % M == 0
-            for ell in range(-b, b + 1) if 0 < 2*abs(ell) < b)}
+        raise ValueError("use the special cases for b=1,2")
+    modulus = 3 * b
+    return {
+        u for u in range(modulus)
+        if gcd(u, modulus) == 1
+        and any((ell * u + a) % modulus == 0
+                for ell in range(-b, b + 1) if 0 < 2 * abs(ell) < b)
+    }
 
 
 def eventual_zero(a, b, p):
@@ -32,15 +37,17 @@ def eventual_zero(a, b, p):
         return a % 3 == 0
     if b == 2:
         return (p - abs(a)) % 6 == 0
-    return (p % (3*b)) in residue_classes(a, b)
+    return p % (3 * b) in residue_classes(a, b)
 
 
 def root_class_count_formula(a, b):
     if b < 3:
-        raise ValueError('not a b>=3 formula')
+        raise ValueError("not a b>=3 formula")
     if a % 3:
-        return 2 * sum(gcd(ell, 3*b) == 1 for ell in range(1, b) if 2*ell < b)
-    return 4 * sum(gcd(m, b) == 1 for m in range(1, b) if 6*m < b)
+        return 2 * sum(gcd(ell, 3 * b) == 1
+                       for ell in range(1, b) if 2 * ell < b)
+    return 4 * sum(gcd(m, b) == 1
+                   for m in range(1, b) if 6 * m < b)
 
 
 def main():
@@ -52,32 +59,42 @@ def main():
             if gcd(a, b) != 1:
                 continue
             if b >= 3:
-                actual_count = len(residue_classes(a,b))
-                expected_count = root_class_count_formula(a,b)
-                assert actual_count == expected_count, (a,b, actual_count, expected_count)
+                actual_count = len(residue_classes(a, b))
+                expected_count = root_class_count_formula(a, b)
+                require(actual_count == expected_count,
+                        f"a={a}, b={b}: class count {actual_count}, expected {expected_count}")
                 examples += 1
-            bound = max(3, 2*abs(a)+(5*b if b>=3 else 0))
+            bound = max(3, 2 * abs(a) + (5 * b if b >= 3 else 0))
             for p in primes:
                 if p <= bound or gcd(p, b) != 1:
                     continue
                 actual = direct_zero(a, b, p)
                 expected = eventual_zero(a, b, p)
-                assert actual == expected, (a,b,p,actual,expected)
+                require(actual == expected,
+                        f"a={a}, b={b}, p={p}: direct={actual}, formula={expected}")
                 count += 1
-    print(f'eventual periodicity: {count} prime/parameter checks')
-    print(f'exact residue counts: {examples} coprime parameters b>=3')
-    from fractions import Fraction as F
-    # Examples: first-obstruction *bad*-prime densities.
-    samples = [(1,2,F(1,2)),(3,2,F(1)),(1,3,F(2,3)),(1,4,F(1,2)),(3,7,F(2,3)),(3,5,F(1))]
-    for a,b,expected_bad in samples:
-        if b==2:
-            density_bad=F(1 if a%3==0 else 1, 1 if a%3==0 else 2)
-        else:
-            modulus=3*b
-            phi=sum(gcd(u,modulus)==1 for u in range(modulus))
-            density_bad=F(phi-len(residue_classes(a,b)),phi)
-        assert density_bad==expected_bad, (a,b,density_bad,expected_bad)
-    print('sample prime densities: six cases verified exactly')
+    print(f"eventual periodicity: {count} prime/parameter checks")
+    print(f"exact residue counts: {examples} coprime parameters b>=3")
 
-if __name__ == '__main__':
+    samples = [
+        (1, 2, Fraction(1, 2)),
+        (3, 2, Fraction(1)),
+        (1, 3, Fraction(2, 3)),
+        (1, 4, Fraction(1, 2)),
+        (3, 7, Fraction(2, 3)),
+        (3, 5, Fraction(1)),
+    ]
+    for a, b, expected_bad in samples:
+        if b == 2:
+            density_bad = Fraction(1) if a % 3 == 0 else Fraction(1, 2)
+        else:
+            modulus = 3 * b
+            phi = sum(gcd(u, modulus) == 1 for u in range(modulus))
+            density_bad = Fraction(phi - len(residue_classes(a, b)), phi)
+        require(density_bad == expected_bad,
+                f"a={a}, b={b}: density {density_bad}, expected {expected_bad}")
+    print("sample prime densities: six cases verified exactly")
+
+
+if __name__ == "__main__":
     main()
