@@ -194,14 +194,14 @@ preserves this integral power-series ring. Evaluation at the origin gives integr
 
 \section{Arithmetic rigidity of an affine germ}
 
-We recall two inputs. The Andr\'e--Chudnovsky--Katz theorem says that the minimal differential operator annihilating a $G$-function defines a globally nilpotent differential module; see \cite{Andre,BCR}. Global nilpotence is preserved by subquotients, direct sums, and algebraic base change. The solvable case of the Grothendieck--Katz conjecture asserts that a connection over a number-field curve whose differential Galois group is virtually solvable and whose $p$-curvatures vanish at almost every finite place is trivialized by a finite algebraic extension; see \cite[Section 2.4.2]{Bost}. Both statements are used only in these established forms.
+We use two established arithmetic theorems. The Andr\'e--Chudnovsky--Katz theorem implies that the differential module of a $G$-function is globally nilpotent \cite{Andre,BCR}. The module spanned by the derivatives of the function is the dual of the scalar-operator module under one standard convention; duality preserves global nilpotence. Global nilpotence is also preserved by subquotients, direct sums, and finite algebraic base change. For the final step we use Bost's Theorem~2.9: a flat principal $G$-bundle over a smooth connected variety over a number field, with $G^\circ$ solvable and with vanishing $p$-curvature at almost every finite place, becomes trivial after a finite étale covering \cite[Theorem~2.9]{Bost}. We apply it to the upper-triangular Borel subgroup of $\mathrm{GL}_2$.
 
 \begin{proposition}\label{prop:affine}
 Suppose $u\in\BB$ and $u'=au+b$ with $a,b\in k$. Then $u\in k$.
 \end{proposition}
 
 \begin{proof}
-Suppose otherwise. Choose $s=t^{1/e}$ so that $u,a,b$ have Laurent expansions with integral exponents, and put $\dv=d/ds$. The chain rule replaces $a,b$ by $es^{e-1}a,es^{e-1}b$ in the equation; denote the new coefficients by $A,B$. Choose a number field $L$ containing all coefficients of these Laurent series, and let $H=L(s,A,B)\subset L((s))$. The extension $H/L(s)$ is finite. All derivations are over $L$. Since $u$ is not algebraic over $\Qbar(t)$, the two-dimensional differential module
+Suppose otherwise. Choose $s=t^{1/e}$ so that $u,a,b$ have Laurent expansions with integral exponents, and put $\dv=d/ds$. The chain rule replaces $a,b$ by $es^{e-1}a,es^{e-1}b$ in the equation; denote the new coefficients by $A,B$. Since $A$ and $B$ are algebraic germs over $\Qbar(s)$, their defining equations involve only finitely many algebraic coefficients; after a finite extension of $\Q$ and a common ramification, their Laurent coefficients lie in a number field $L$. Enlarge $L$ also to contain the coefficients of $u$, and put $H=L(s,A,B)\subset L((s))$. The extension $H/L(s)$ is finite. All derivations are over $L$. Since $u$ is not algebraic over $\Qbar(t)$, the two-dimensional differential module
 \[
  M=H\cdot1\oplus H\cdot u,\qquad
  \dv(1)=0,\quad \dv u=A u+B
@@ -240,7 +240,7 @@ Let $h\in\PP$ have coefficients in a number field, and suppose that $h$ is Liouv
 \end{lemma}
 
 \begin{proof}
-Put $K_0=k\langle h\rangle$. Since $K_0\subset\PP$ and $\Qbar\subset K_0$, its field of constants is exactly $\Qbar$, which is algebraically closed. Moreover $K_0$ is countable: $k$ is countable and adjoining one germ and its derivatives preserves countability. Let $\widehat K_0$ be a differential closure of $K_0$, viewed as the prime model of $\mathrm{DCF}_0$ over $K_0$. By \cite[Section~3, Corollary~3.5]{MP}, its field of constants is still $\Qbar$.
+Put $K_0=k\langle h\rangle$. Since $K_0\subset\PP$ and $\Qbar\subset K_0$, its field of constants is exactly $\Qbar$, which is algebraically closed. Moreover $K_0$ is countable: $k$ is countable and adjoining one germ and its derivatives preserves countability. Let $\widehat K_0$ be a differential closure of $K_0$, viewed as the prime model of $\mathrm{DCF}_0$ over $K_0$. By \cite[Fact~3.3 and Corollary~3.5]{MP}, its field of constants is still $\Qbar$.
 
 A finite Liouvillian presentation of $h$ over $\C(t)$ uses only finitely many complex constants $c_1,\ldots,c_r$. For the particular element $h$, choose finitely many tower generators and record their algebraic, primitive, or exponential-integral relations, together with the final relation expressing $h$ in the tower. Introducing the $c_i$ as variables with $c_i'=0$ and clearing denominators by auxiliary inverse variables gives a finite system $\Sigma$ of differential polynomial equations and inequations over $K_0$. By assumption, $\Sigma$ has a solution in a differential extension of $K_0$.
 
