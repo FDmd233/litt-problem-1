@@ -13,6 +13,8 @@ jobs:
           python-version: '3.12'
       - run: python verification/verify_pii_obstruction.py
       - run: python verification/verify_prime_sieve.py
+      - run: python -O verification/verify_pii_obstruction.py
+      - run: python -O verification/verify_prime_sieve.py
       - run: python verification/verify_checksums.py
   latex:
     runs-on: ubuntu-latest
