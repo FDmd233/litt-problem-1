@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-message: "If you use this research draft, please cite it as a work in progress."
+message: "If you use this preprint, please cite it as follows."
 title: "Arithmetic Rigidity of Liouvillian Differential Germs"
 authors:
   - family-names: He
@@ -8,6 +8,7 @@ version: 0.2.0
 date-released: 2026-12-01
 repository-code: "https://github.com/FDmd233/litt-problem-1"
 abstract: >-
-  A research draft on the finite-denominator implication of the Lam-Litt
-  conjecture for Liouvillian solutions of ordinary rational differential
-  equations, together with a differential-field rigidity statement.
+  We prove the finite-denominator implication of Litt Problem 1 for
+  Liouvillian formal solutions of ordinary rational differential equations
+  of arbitrary order, and establish a differential-field rigidity theorem
+  for globally bounded Laurent-Puiseux germs.
