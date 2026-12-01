@@ -21,7 +21,7 @@ jobs:
       - name: Compile manuscript
         working-directory: liouvillian
         run: latexmk -pdf -interaction=nonstopmode -halt-on-error main.tex
-      - name: Inspect the PDF and check public-facing text
+      - name: Inspect PDF and public-facing text
         working-directory: liouvillian
         run: |
           set -eu
@@ -30,19 +30,27 @@ jobs:
           pdfinfo main.pdf | grep -E 'Pages:|Page size:|PDF version:'
           pdftotext main.pdf /tmp/liouvillian-paper.txt
           ! grep -Ei 'not a submission-ready manuscript|should not be submitted to ANT|ANT submission checklist|MSP.*policy' /tmp/liouvillian-paper.txt
-      - name: Clean auxiliary files, regenerate repository checksums, and verify
+      - name: Render every page for visual inspection
+        working-directory: liouvillian
+        run: |
+          mkdir -p build-visual-qa
+          pdftoppm -png -r 110 main.pdf build-visual-qa/page
+      - uses: actions/upload-artifact@v4
+        with:
+          name: liouvillian-preprint-visual-qa
+          path: |
+            liouvillian/main.pdf
+            liouvillian/build-visual-qa/*.png
+          if-no-files-found: error
+      - name: Clean auxiliary files, regenerate checksums, and verify
         run: |
           set -eu
+          rm -rf liouvillian/build-visual-qa
           cd liouvillian
           latexmk -c
           cd ..
           make checksums
           make verify
-      - uses: actions/upload-artifact@v4
-        with:
-          name: liouvillian-preprint
-          path: liouvillian/main.pdf
-          if-no-files-found: error
       - name: Commit compiled PDF and checksums
         run: |
           git config user.name "github-actions[bot]"
