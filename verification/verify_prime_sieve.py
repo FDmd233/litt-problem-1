@@ -33,12 +33,14 @@ def residue_classes(a, b):
     }
 
 
-def eventual_zero(a, b, p):
+def eventual_zero(a, b, p, classes=None):
     if b == 1:
         return a % 3 == 0
     if b == 2:
         return (p - abs(a)) % 6 == 0
-    return p % (3 * b) in residue_classes(a, b)
+    if classes is None:
+        classes = residue_classes(a, b)
+    return p % (3 * b) in classes
 
 
 def root_class_count_formula(a, b):
@@ -59,8 +61,10 @@ def main():
         for a in range(-35, 36):
             if gcd(a, b) != 1:
                 continue
+            classes = None
             if b >= 3:
-                actual_count = len(residue_classes(a, b))
+                classes = residue_classes(a, b)
+                actual_count = len(classes)
                 expected_count = root_class_count_formula(a, b)
                 require(actual_count == expected_count,
                         f"a={a}, b={b}: class count {actual_count}, expected {expected_count}")
@@ -70,7 +74,7 @@ def main():
                 if p <= bound or gcd(p, b) != 1:
                     continue
                 actual = direct_zero(a, b, p)
-                expected = eventual_zero(a, b, p)
+                expected = eventual_zero(a, b, p, classes)
                 require(actual == expected,
                         f"a={a}, b={b}, p={p}: direct={actual}, formula={expected}")
                 count += 1
