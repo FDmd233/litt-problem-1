@@ -1,30 +1,63 @@
-# First denominator obstructions for a Painleve II family
+# Arithmetic Results for Litt Problem 1
 
-**Research preprint v0.2.0 | 23 November 2026 | Zhijie He**
+**Zhijie He · Research preprints · 2026**
 
-We study the formal zero-initial solution of
+This repository contains two distinct results related to Litt Problem 1. Neither is claimed to solve the unrestricted problem.
 
-$$y''=2y^3+ty+A,\qquad y(0)=y'(0)=0.$$
+## 1. The zero-initial Painlevé II family
 
-The first possible $p$-adic denominator obstruction has a closed factorization for every prime $p>3$:
+We study
+\[
+y''=2y^3+ty+A,\qquad y(0)=y'(0)=0.
+\]
 
-$$H_p(A)=C_p A\prod_{j=1}^{\lfloor p/6\rfloor}(A^2-9j^2),$$
+For every prime $p>3$, the manuscript determines the first possible denominator obstruction as an explicit polynomial in the parameter:
+\[
+H_p(A)=C_p A\prod_{j=1}^{\lfloor p/6\rfloor}(A^2-9j^2),
+\]
+with $C_p\in\mathbb F_p^\times$ given explicitly.
 
-with $C_p\in\mathbb F_p^*$ given in the paper. This identifies the first bad coefficient, its valuation, and the exceptional parameter residues. For $A=1$, **every prime except $3$** divides some Taylor-coefficient denominator, first appearing at degree $p$ or $p+1$.
+For rational $A=a/b$ in lowest terms, the first obstruction is eventually determined by finitely many residue classes of $p$ modulo $3b$ when $b\ge3$, and modulo $6$ when $b=2$. The paper gives the corresponding natural densities. It also proves the finite-denominator classification within this zero-initial family.
 
-**New in v0.2.0:** for every reduced rational parameter $A=a/b$, first-obstructed primes are eventually described by explicit congruence classes modulo $3b$ ($b\ge3$), or modulo $6$ ($b=2$). Their natural density is an explicit rational number determined only by the denominator $b$ and whether $3$ divides the numerator $a$; it is positive unless $A\in3\mathbb Z$, when it is zero. Examples: $A=1/3$ has density $2/3$, $A=1/2$ has density $1/2$, and $A=3/2$ has density $1$.
+- [PDF](paper/main.pdf)
+- [LaTeX source](paper/main.tex)
+- [Exact recurrence and obstruction checks](verification/verify_pii_obstruction.py)
+- [Prime-congruence checks](verification/verify_prime_sieve.py)
 
-The proof also gives the finite-denominator criterion $A\in3\mathbb Z$ for this zero-initial family, compatible with the classical Painleve II algebraic-solution classification.
+The finite computations check instances and implementation consistency; the all-prime statements are proved in the manuscript.
 
-## Manuscript and checks
+## 2. Liouvillian differential germs
 
-- [Paper (PDF)](paper/main.pdf) | [LaTeX source](paper/main.tex)
-- [First-obstruction exact checks](verification/verify_pii_obstruction.py)
-- [Prime-congruence exact checks](verification/verify_prime_sieve.py)
-- [Literature comparison](PRIOR_ART.md) | [Chinese mathematical review](REVIEW_ZH.md)
-- [Research directions](RESEARCH_ROADMAP.md) | [Release notes](RELEASE_NOTES.md)
-- [AI-use disclosure](AI_ASSISTANCE.md) | [Citation metadata](CITATION.cff)
+The second manuscript proves the finite-denominator implication of Litt Problem 1 for Liouvillian formal solutions of ordinary rational differential equations of arbitrary order.
 
-Run `make verify` for exact computations and SHA checks, or `make pdf` to rebuild the manuscript with TeX Live and `latexmk`. Continuous integration performs both mathematical script checks and a LaTeX build. The computations check finite instances; the all-prime assertions are proved in the manuscript.
+Its main structural statement concerns globally bounded Laurent–Puiseux germs. A finite Puiseux descent through a Liouvillian tower produces a first-order affine differential equation in every nontrivial algebraically closed differential intermediate field of the type specified in the paper. The resulting rank-two module is controlled by global nilpotence of G-function modules and Bost's theorem for flat principal bundles with solvable neutral structural group.
 
-This is a complete result for **one special nonlinear family** related to Litt Problem 1, not a solution of the unrestricted problem for arbitrary ordinary rational ODEs.
+- [PDF](liouvillian/main.pdf)
+- [Complete LaTeX source](liouvillian/main.tex)
+- [Citation metadata](liouvillian/CITATION.cff)
+
+This is a Liouvillian case, not a solution of the unrestricted problem. In particular, it does not establish the finite-denominator implication for arbitrary ordinary rational ODEs.
+
+## Prior work and scope
+
+The Painlevé II manuscript distinguishes its first-obstruction polynomial from the classical classification of rational Painlevé II solutions and from the modular congruences for Yablonskii–Vorob'ev polynomials. The [prior-art map](PRIOR_ART.md) records the relevant sources and the limits of the comparison.
+
+## Reproduction
+
+With Python 3, TeX Live, and latexmk installed:
+
+~~~sh
+make verify
+make pdf
+make liouvillian-pdf
+~~~
+
+The verification target runs both exact-arithmetic programs in normal and optimized Python modes, then checks the SHA-256 manifest. The GitHub Actions workflows rebuild the manuscripts and update the generated PDF and manifest.
+
+## Citation and disclosure
+
+- [Painlevé II citation metadata](CITATION.cff)
+- [Liouvillian manuscript citation metadata](liouvillian/CITATION.cff)
+- [AI assistance disclosure](AI_ASSISTANCE.md)
+
+AI tools materially contributed to mathematical exploration and proof drafting; the contribution is disclosed in the repository. The named human author is responsible for the mathematical content.
