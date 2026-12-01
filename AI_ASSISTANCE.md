@@ -2,17 +2,16 @@
 
 ## Litt Problem 1: Liouvillian differential germs
 
-For the research draft in `liouvillian/`, AI systems materially contributed to:
-- formulating and drafting the first-order affine-witness lemma and its finite Puiseux-descent proof;
-- formulating and drafting the arithmetic field of globally bounded germs and its algebraic-closure argument;
-- developing and writing the G-function, global-nilpotence, and rank-two p-curvature argument;
-- developing and writing the constant-field descent argument using differential closures;
-- literature triage, citation identification, proof exposition, and LaTeX preparation.
+AI tools materially contributed to the mathematical exploration and drafting of the Liouvillian manuscript in the liouvillian subdirectory, including:
 
-These are substantive contributions to mathematical arguments, not merely copy-editing. The current manuscript is therefore identified as a substantially AI-assisted research draft. No AI system is listed as an author. The named human author is responsible for independently checking every proof and reference, determining which results they can legitimately claim, and deciding whether and how to redevelop the work.
+- the affine-witness lemma and its Puiseux-descent proof;
+- the field of globally bounded germs and its algebraic-closure argument;
+- the G-function, global-nilpotence, and rank-two p-curvature argument;
+- the constant-field descent argument using differential closures;
+- literature identification, proof exposition, and LaTeX preparation.
 
-**Journal-policy warning:** MSP's current policy states that AI use in mathematical arguments and citations must be acknowledged and that papers largely created by AI may not be submitted. This version should not be submitted to Algebra & Number Theory as it stands. The disclosure does not itself make a substantially AI-created paper eligible for submission. Merely checking or editing this AI-generated draft does not remove the restriction; any future submission would need to be a genuinely new, human-authored manuscript based on independently verified results.
+These contributions shaped mathematical arguments and are not limited to copy-editing. No AI system is listed as an author. The named human author is responsible for the mathematical content and the final manuscript.
 
 ## Other repository work
 
-AI tools have also been used in parts of the repository for exploratory mathematical reasoning, literature triage, exact-arithmetic script development, consistency checks, and language editing. Individual papers should retain their own contribution-specific disclosures where AI materially shaped their arguments or citations.
+AI tools have also contributed to exploratory mathematical reasoning, literature triage, exact-arithmetic code, consistency checks, and language editing in other projects in this repository. Individual manuscripts retain contribution-specific disclosures where AI materially shaped their arguments or citations.
