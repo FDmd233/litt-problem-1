@@ -25,7 +25,9 @@
       "title": "Arithmetic Rigidity of Liouvillian Differential Germs",
       "source": "liouvillian/main.tex",
       "pdf": "liouvillian/main.pdf",
-      "scope": "Finite-denominator implication under a Liouvillian hypothesis for ordinary rational ODEs of arbitrary order."
+      "scope": "Finite-denominator implication under a Liouvillian hypothesis for ordinary rational ODEs of arbitrary order.",
+      "version": "0.2.1",
+      "date": "2026-12-02"
     }
   ],
   "last_updated": "2026-12-02"
