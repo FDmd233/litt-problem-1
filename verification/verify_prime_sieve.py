@@ -15,9 +15,10 @@ def is_prime(p):
 
 def direct_zero(a, b, p):
     require(p > 3 and gcd(p, b) == 1, "direct_zero requires p>3 and p coprime to b")
-    aa = (a * pow(b, -1, p)) % p
     r = p // 6
-    return any(aa == (3 * j) % p for j in range(-r, r + 1))
+    # The allowed j are -r,...,r; modulo p these are 0,...,r and p-r,...,p-1.
+    j = (a * pow((3 * b) % p, -1, p)) % p
+    return j <= r or j >= p - r
 
 
 def residue_classes(a, b):
