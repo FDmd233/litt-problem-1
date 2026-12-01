@@ -1,6 +1,5 @@
-8ab1b26c28d4bdcad54cd738b4bcd18cd5888d7c7f11d0a9fecfaeaade10e325  ./.github/workflows/build-pdf.yml
-26674fcdae4a7714662741e0b1ae564376dbaf8a3d3221c50ca6175acf69b1d1  ./.github/workflows/liouvillian-pdf.yml
-e7127de07bf4b820fd7eded0b19f7d25f334dcb1e6ddf332c08cbf7f04ef7e46  ./.github/workflows/verify.yml
+b38bbb4825be83fee60b49a5b85596fae30936c8e8f6a110c8118c9d3670f143  ./.github/workflows/build-pdf.yml
+59476a1acb932ebce54165b876057fdecde5ab31a034e4f5a6d076e1c94622d0  ./.github/workflows/verify.yml
 df8afa1a86d64d2e0cfa3fc0231daea510746c112264a282a8adc406ed1c1c21  ./.gitignore
 dea067b7444ddddeac81aa1a7cb20dc79438ecd8f67bdca05f83e4d0e9a43946  ./AI_ASSISTANCE.md
 5cb9e4ddefb0d0f3908cd8dbaa5b3d13521b9b8df4411bf5e8540599e462de61  ./CITATION.bib
@@ -12,10 +11,10 @@ ca9be911820b7fc1204d7a0518c51fd95181a5438e2a116fe1cbacca7d85d3c5  ./CITATION.cff
 5302c264a3430250dd6e0578b2cb60d9ab150e7ef97c19ff0b431dbe53b64238  ./RELEASE_NOTES.md
 e348f1aeee2e1d4ea771d19f827b5e7f72b9495cae86dac151559cb5691ad37f  ./liouvillian/CITATION.cff
 c0d7c9f927b7534cedee08e86f4d76856da9361f86efc97bf16bcea27c8fc22e  ./liouvillian/README.md
-eb28daab049f450c130e922d349eec58e9eaf3877fa41252025ecf891ac872fc  ./liouvillian/main.pdf
-184d993ce7e6f612928c116f78c03a0f266f1d890af3c755eae5cbec2c8cec43  ./liouvillian/main.tex
+4b839af24cad842ea7fe5175915e87555297032e55fa576d8ccb25c443aca6e7  ./liouvillian/main.pdf
+a1ac17a59d34db040240bd84faf1233aa673e8a58b7568fd51ed67eeb54e25de  ./liouvillian/main.tex
 4a0437fe49c33af0e46ac8553e661ef0df28a8a1d5b745522c6cf00fbc05326c  ./metadata.json
-a1be06774ab4403bee36fe86659f6e4fe7419c7c4473738f2c6458b8e572cf70  ./paper/main.pdf
+7aa5557d37d6ffe460dc1d8da6d58cac4c57243366246b3e698e1affc74bd771  ./paper/main.pdf
 c4288cb79b1334dc0afe0bd1535fe2273a123f393c72995b82faffb2080e61e7  ./paper/main.tex
 446878aa07e9d203ca9558b7fbca2c32b4bce77b1d681430e8bb0188f0e32d00  ./verification/verify_checksums.py
 89221c6c52ccd49d5df888680e1992f5d6875fcd552dc4c13885ba85d66f7f25  ./verification/verify_pii_obstruction.py
