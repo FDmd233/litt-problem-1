@@ -27,6 +27,10 @@ The unrestricted finite-denominator implication in Litt Problem 1 and the superl
 - The manuscript now distinguishes the finite-denominator implication from the superlinear finite-window assertion.
 - The manuscript records the relevant Srinivasan corrigendum and avoids relying on the pre-corrigendum proof.
 
+## Prior-art boundary
+
+The closest directly relevant structural result is Kumbhakar--Roy--Srinivasan, *A classification of first order differential equations*, J. Algebra 644 (2024), 580--608, especially Theorem 4.4 and Remark 4.5. Theorem 4.4 gives affine-generator structure for intermediate fields in connected Liouvillian Picard--Vessiot extensions; Remark 4.5 gives a disconnected counterexample for an intermediate field that is not algebraically closed. The present affine-witness lemma is stated for an algebraically closed base and an algebraically closed intermediate field lying in the algebraic closure of a finite Liouvillian tower. It is not a new classification theorem. Whether this precise algebraic-closure strengthening follows from the cited connected-PV result by a shorter reduction must be checked before claiming novelty.
+
 ## Independent verification still required
 
 - Have a differential algebraist independently verify every step of the affine-witness lemma, especially the first-failure linear-disjointness argument and the finite-rank argument that forces a Puiseux coefficient outside the preceding field.
