@@ -1,4 +1,15 @@
-# Painleve II 零初值族的首分母障碍
+# Litt #1 与 LL25 研究成果
+
+**2026 年 12 月 2 日 · Zhijie He**
+
+一般 Litt #1 和 LL25 仍未解决。仓库保留完整特殊族论文及其他研究稿。
+
+- [任意阶 Liouvillian 有限分母定理](liouvillian/README.md) | [PDF](liouvillian/main.pdf)
+- [任意阶循环超几何族分类与超线性窗口](research/balanced-cyclic/README.md)
+- [成果索引及研究边界](research/RESULTS.zh-CN.md) | [英文](research/RESULTS.md)
+- [AI 使用声明](AI_ASSISTANCE.md)
+
+## Painlevé II 论文
 
 **研究预印本 v0.2.0 | 2026 年 11 月 23 日 | Zhijie He**
 

@@ -1,4 +1,15 @@
-# First denominator obstructions for a Painleve II family
+# Litt Problem 1 and Lam–Litt integrality
+
+**Research collection · 2 December 2026 · Zhijie He**
+
+The unrestricted problem remains open. The repository collects manuscripts and research drafts on specific classes.
+
+- [Liouvillian differential germs](liouvillian/README.md) | [PDF](liouvillian/main.pdf)
+- [Balanced cyclic family: classification and superlinear-window obstruction](research/balanced-cyclic/README.md)
+- [Research results and remaining problems](research/RESULTS.md) | [中文成果索引](research/RESULTS.zh-CN.md)
+- [AI assistance disclosure](AI_ASSISTANCE.md)
+
+## Painlevé II manuscript
 
 **Research preprint v0.2.0 | 23 November 2026 | Zhijie He**
 

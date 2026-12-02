@@ -16,3 +16,7 @@ These are substantive contributions to mathematical arguments, not merely copy-e
 ## Other repository work
 
 AI tools have also been used in parts of the repository for exploratory mathematical reasoning, literature triage, exact-arithmetic script development, consistency checks, and language editing. Individual papers should retain their own contribution-specific disclosures where AI materially shaped their arguments or citations.
+
+## Research collection, 2 December 2026
+
+The additional proof drafts and research summaries in `research/` also contain substantive AI contributions to mathematical reasoning, proof formulation, literature triage and exposition. They are archival research materials, not independently refereed results. This update did not conduct a new independent proof audit. Existing manuscript-specific disclosures and editorial restrictions remain in force.
