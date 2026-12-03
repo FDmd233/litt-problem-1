@@ -8,22 +8,22 @@ Research date: 2026-11-19. This is a proof developed in the present research cha
 
 Let `A(z) ∈ Mat_r(Q(z))` be regular at `z=0`, and consider `Y'=AY`. Work in the projective chart whose last coordinate is nonzero. A projective formal horizontal solution is represented by
 
-$$
+```math
 v=(f_1,\ldots,f_{r-1},1)^T,\qquad
 v'=Av-\lambda v,\qquad \lambda=(Av)_r.
-$$
+```
 
 The normalized horizontal lift is
 
-$$
+```math
 u'=\lambda u,\quad u(0)=1,\qquad Y=uv.
-$$
+```
 
 Thus `Y'=AY` and `Y(0)=v(0)`. For a prime `p` at which `A` has integral Taylor coefficients, write
 
-$$
+```math
 \nabla=\partial_z-A,\qquad \Psi_p=\nabla^p
-$$
+```
 
 on `F_p[[z]]^r`. Since `∂_z^p=0` on this ring, `Ψ_p` is an `F_p[[z]]`-linear matrix. Suppose `Ψ_p^e=0` for some `e≥1`; one may always take `e=r` if the p-curvature is nilpotent.
 
@@ -33,32 +33,32 @@ All integrality statements below concern ordinary Taylor coefficients, not divid
 
 **Lemma.** Let `λ∈Z_p[[z]]` and suppose the scalar connection `∂−λ` has zero p-curvature after reduction. If
 
-$$
+```math
 u'=\lambda u,\qquad u(0)=1,\qquad u=\sum_{n\ge0}u_nz^n,
-$$
+```
 
 then
 
-$$
+```math
 v_p(u_n)\ \ge\ \lfloor n/p\rfloor-v_p(n!)
 =-\sum_{j\ge2}\lfloor n/p^j\rfloor.
 \tag{S}
-$$
+```
 
 In particular, `u_n` is p-integral for every `0≤n<p²`.
 
 **Proof.** Put `L=∂+λ`. The elementary scalar p-curvature identity is
 
-$$
+```math
 (\partial+\bar\lambda)^p
 =\partial^p+\bar\lambda^p+\partial^{p-1}\bar\lambda.
-$$
+```
 
 The analogous identity for `∂−λ` shows that its p-curvature vanishes exactly when that of `L` vanishes. Consequently `L^p` maps `Z_p[[z]]` into `pZ_p[[z]]`. Thus `T=L^p/p` is a well-defined `Z_p`-linear endomorphism of `Z_p[[z]]`. Writing `n=qp+s`, `0≤s<p`, gives
 
-$$
+```math
 L^n(1)=p^qT^qL^s(1)\in p^qZ_p[[z]].
-$$
+```
 
 Successive differentiation of `u'=λu` gives `u^{(n)}=uL^n(1)`, hence `n!u_n=(L^n1)(0)`. Legendre's formula for `v_p(n!)` proves (S). ∎
 
@@ -76,55 +76,55 @@ This argument does **not** assert that `u` is p-integral to all orders.
 
 **Theorem B.** Suppose only the coefficients of all `f_i` through degree `N≥p−1` are p-integral. Assume `Ψ_p^e=0`. Set
 
-$$
+```math
 M=\min\!\left\{p^2-1,\ p-1+\left\lceil\frac{N-p+1}{e}\right\rceil\right\}.
 \tag{B}
-$$
+```
 
 Then all coefficients of the normalized lift `Y` through degree `M` are p-integral.
 
 **Proof.** Let `v_N` be the degree-`N` truncation of `v`, keeping its last coordinate identically `1`, and put `λ_N=(Av_N)_r`. Both are integral formal series. Because `v_N−v=O(z^{N+1})` and `λ_N−λ=O(z^{N+1})`,
 
-$$
+```math
 \nabla v_N=-\lambda_Nv_N+R,
 \qquad R\in z^N Z_p[[z]]^r.
 \tag{1}
-$$
+```
 
 Inductively, application of `∇` lowers the order of an error term by at most one. Therefore
 
-$$
+```math
 \nabla^p v_N=(\partial-\lambda_N)^p(1)v_N+O(z^{N-p+1}).
 \tag{2}
-$$
+```
 
 Reduce (2) modulo `p`. Write `L_0=N−p+1`, `β=(∂−\bar λ_N)^p(1)`. Then
 
-$$
+```math
 \Psi_p\bar v_N\equiv\beta\bar v_N\pmod{z^{L_0}}.
-$$
+```
 
 Since `Ψ_p` is linear over `F_p[[z]]`, its `e`-th power gives `β^e \bar v_N≡0 mod z^{L_0}`. The last coordinate of `v_N` is `1`, hence
 
-$$
+```math
 \operatorname{ord}_z\beta\ge K:=\left\lceil L_0/e\right\rceil.
 \tag{3}
-$$
+```
 
 Write `\bar λ_N=Σ_{j≥0}a_jz^j`. The scalar p-curvature formula gives, up to a sign irrelevant here,
 
-$$
+```math
 \beta=\pm\sum_{j\ge0}
 \bigl(a_j^p-a_{p(j+1)-1}\bigr)z^{pj}.
 \tag{4}
-$$
+```
 
 Set `T=K+p−1`. If `p(j+1)−1<T`, then `pj<K`, and (3)–(4) imply the relation
 
-$$
+```math
 a_{p(j+1)-1}=a_j^p.
 \tag{5}
-$$
+```
 
 One can consequently extend the first `T` coefficients `a_0,...,a_{T−1}` to a formal series `\lambda^* mod p` satisfying (5) for **every** `j`: process coefficient indices in increasing order; at index `m≡p−1 mod p`, prescribe the coefficient from the already chosen index `(m+1)/p−1`; all other new coefficients are free. Compatibility at already fixed indices is exactly what was just checked.
 
@@ -138,12 +138,12 @@ Two points are essential: (i) the auxiliary `λ*` is used only to prove a finite
 
 Suppose `A` has nilpotent p-curvature at almost all primes. If the projective solution is `ω(p)`-integral with `ω(p)/p→∞`, Theorem B shows that its normalized linear lift is `\widetilde\omega(p)`-integral with
 
-$$
+```math
 \widetilde\omega(p)=
 \min\!\left\{p^2-1,\ p-1+
 \left\lceil\frac{\omega(p)-p+1}{r}\right\rceil\right\},
 \qquad \widetilde\omega(p)/p\to\infty.
-$$
+```
 
 The converse is immediate: if a normalized linear solution has last coordinate `1+O(z)` and is integral through degree `N`, formal division preserves integrality through `N`. Thus, for globally nilpotent ordinary connections, projective omega-integrality and normalized linear omega-integrality are equivalent.
 
@@ -157,9 +157,9 @@ Consequently, any theorem forcing a nonintegral coefficient of the fixed normali
 
 Under full projective S-integrality, (S) bounds the good-prime contribution to the logarithm of the common denominator of `u_0,...,u_n` by
 
-$$
+```math
 n\sum_p\frac{\log p}{p(p-1)}=O(n).
-$$
+```
 
 At the finitely many bad primes, the ordinary rational linear system `Y'=AY` gives an exponential bound on the denominators of its Taylor coefficients. The same applies to `u=Y_r`. Complex convergence gives an exponential archimedean bound. Therefore `u` is a G-function. In fact every coordinate of `Y` is a G-function: at good primes multiplication by the integral vector `v` preserves the same monotone bound (S), while at the finitely many bad primes the linear system itself supplies the exponential denominator bound; all coordinates satisfy linear ODEs and converge near the ordinary initial point.
 
@@ -187,47 +187,47 @@ There is a separate application beyond genus-one families. Lam–Litt Theorem 3.
 
 Let
 
-$$
+```math
 w^{(r)}+c_{r-1}w^{(r-1)}+\cdots+c_0w=0
-$$
+```
 
 be ordinary at the initial point, and set `g=w'/w` with `w(0)=1`. Each ratio `w^{(j)}/w` is the differential polynomial `B_j(g)` defined by
 
-$$
+```math
 B_0=1,\quad B_{j+1}=B_j'+gB_j.
-$$
+```
 
 The generalized Riccati equation is
 
-$$
+```math
 B_r(g)+c_{r-1}B_{r-1}(g)+\cdots+c_0=0.
-$$
+```
 
 It is an ordinary rational scalar ODE of order `r−1` because `B_r` has leading derivative `g^{(r−1)}` with coefficient `1`. S-integrality of `g` implies S-integrality of all projective ratios. Omega-integrality also transfers to the ratios with only the fixed loss `r−2` in the truncation length. Thus the bridge gives genuine scalar ordinary nonlinear families of arbitrary order covered by the applicable linear omega-integrality theorem.
 
 For example, the symmetric-square equation of `y''+ay'+by=0` is
 
-$$
+```math
 w'''+3aw''+(a'+4b+2a^2)w'+(2b'+4ab)w=0.
-$$
+```
 
 Its logarithmic derivative satisfies the explicit second-order ordinary nonlinear equation
 
-$$
+```math
 g''+3gg'+g^3+3a(g'+g^2)
 +(a'+4b+2a^2)g+(2b'+4ab)=0.
-$$
+```
 
 Taking the Legendre Picard–Fuchs coefficients `a=(1−2z)/(z(1−z))`, `b=−1/(4z(1−z))`, and any rational ordinary initial point `z=s≠0,1`, Theorem 4.1.1 and the bridge imply that **every rational initial pair `(g(s),g'(s))` has infinitely many denominator primes**, and indeed fails omega-integrality. This is a nonlinear order-two statement; it is not restricted to the Veronese image of rank-two initial data.
 
 Explicitly, writing `Q=z(1−z)`, this second-order equation is
 
-$$
+```math
 \boxed{\quad
 g''=-3gg'-g^3-3\frac{Q'}Q(g'+g^2)
 -\frac{(Q')^2-3Q}{Q^2}g+\frac{Q'}{2Q^2}.
 \quad}
-$$
+```
 
 Its right-hand side is regular at every `(s,d,e)` with `s∈Q\setminus{0,1}` and `d,e∈Q`. The associated normalized linear solution has jet `w(s)=1`, `w'(s)=d`, `w''(s)=e+d²`, so its initial vector is always nonzero. This checks the actual ordinary-point hypothesis and the initial condition in the cited theorem, rather than only a formal elimination identity.
 

@@ -15,17 +15,21 @@ The unrestricted problem remains open. The repository collects manuscripts and r
 
 We study the formal zero-initial solution of
 
-$$y''=2y^3+ty+A,\qquad y(0)=y'(0)=0.$$
+```math
+y''=2y^3+ty+A,\qquad y(0)=y'(0)=0.
+```
 
-The first possible $p$-adic denominator obstruction has a closed factorization for every prime $p>3$:
+The first possible $`p`$-adic denominator obstruction has a closed factorization for every prime $`p>3`$:
 
-$$H_p(A)=C_p A\prod_{j=1}^{\lfloor p/6\rfloor}(A^2-9j^2),$$
+```math
+H_p(A)=C_p A\prod_{j=1}^{\lfloor p/6\rfloor}(A^2-9j^2),
+```
 
-with $C_p\in\mathbb F_p^*$ given in the paper. For a $p$-integral parameter, a nonzero value of $H_p(A)$ identifies the first nonintegral coefficient and gives its valuation $-1$. A zero of $H_p$ shows only that this candidate coefficient is integral, not that all later ones are. For $A=1$, **every prime except $3$** divides some Taylor-coefficient denominator: $2$ first appears at degree $2$, and primes $p>3$ first appear at degree $p$ or $p+1$.
+with $`C_p\in\mathbb F_p^*`$ given in the paper. For a $`p`$-integral parameter, a nonzero value of $`H_p(A)`$ identifies the first nonintegral coefficient and gives its valuation $`-1`$. A zero of $`H_p`$ shows only that this candidate coefficient is integral, not that all later ones are. For $`A=1`$, **every prime except $`3`$** divides some Taylor-coefficient denominator: $`2`$ first appears at degree $`2`$, and primes $`p>3`$ first appear at degree $`p`$ or $`p+1`$.
 
-**New in v0.2.0:** for every reduced rational parameter $A=a/b$, first-obstructed primes are eventually described by explicit congruence classes modulo $3b$ ($b\ge3$), or modulo $6$ ($b=2$). Their natural density is an explicit rational number determined only by the denominator $b$ and whether $3$ divides the numerator $a$; it is positive unless $A\in3\mathbb Z$, when it is zero. Examples: $A=1/3$ has density $2/3$, $A=1/2$ has density $1/2$, and $A=3/2$ has density $1$.
+**New in v0.2.0:** for every reduced rational parameter $`A=a/b`$, first-obstructed primes are eventually described by explicit congruence classes modulo $`3b`$ ($`b\ge3`$), or modulo $`6`$ ($`b=2`$). Their natural density is an explicit rational number determined only by the denominator $`b`$ and whether $`3`$ divides the numerator $`a`$; it is positive unless $`A\in3\mathbb Z`$, when it is zero. Examples: $`A=1/3`$ has density $`2/3`$, $`A=1/2`$ has density $`1/2`$, and $`A=3/2`$ has density $`1`$.
 
-The proof also gives the finite-denominator criterion $A\in3\mathbb Z$ for this zero-initial family, compatible with the classical Painleve II algebraic-solution classification.
+The proof also gives the finite-denominator criterion $`A\in3\mathbb Z`$ for this zero-initial family, compatible with the classical Painleve II algebraic-solution classification.
 
 ## Manuscript and checks
 

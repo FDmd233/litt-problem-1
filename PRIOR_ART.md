@@ -20,10 +20,11 @@ The problem page is listed as open as of 23 November 2026. The current repositor
 
 These sources already cover the classical rational solutions, coefficient formulas, and important modular/divisibility properties of the Yablonskii--Vorob'ev polynomials. In particular, Kaneko--Ochiai prove a congruence of the form
 
-$$
+```math
 T_{mp+n}(x)\equiv x^{d_{mp+n}-d_n}T_n(x)\pmod p,
-$$
-for their Yablonskii--Vorob'ev normalization (with the indices and degree convention as in their paper). This is a substantial modular reduction theorem and is directly relevant to the specializations used here. The present manuscript's candidate increment is a different object: the first nonintegral Taylor coefficient of the formal zero-initial solution with an indeterminate forcing parameter, normalized as a polynomial in that parameter. A complete comparison must translate the two normalizations and determine whether the Kaneko--Ochiai congruence, together with their coefficient formulas, already implies the displayed obstruction polynomial or its scalar. We have not established that it does not. Freitag--Nagloo recall Murata's classification: an algebraic solution of PII exists only for integral parameter, and in that case the algebraic solution is unique and rational. Together with the $t^3$-support pattern of the Yablonskii--Vorob'ev polynomials, this identifies the algebraic (and rational) zero-initial locus as $A\in3\mathbb Z$. Eisenstein's theorem gives finite denominator support on this locus. The classical classification alone says nothing about whether a transcendental germ has only finitely many denominator primes. The arithmetic argument establishes the converse in this family by giving explicit first-obstructed progressions. No novelty is claimed for the classical locus, the rational solutions, or the Bäcklund transformation. Its specific assertion is the complete first-obstruction polynomial for the formal zero-initial-value family with an indeterminate forcing parameter, together with an explicit arithmetic progression of first bad primes for every rational parameter outside $3\mathbb Z$.
+```
+
+for their Yablonskii--Vorob'ev normalization (with the indices and degree convention as in their paper). This is a substantial modular reduction theorem and is directly relevant to the specializations used here. The present manuscript's candidate increment is a different object: the first nonintegral Taylor coefficient of the formal zero-initial solution with an indeterminate forcing parameter, normalized as a polynomial in that parameter. A complete comparison must translate the two normalizations and determine whether the Kaneko--Ochiai congruence, together with their coefficient formulas, already implies the displayed obstruction polynomial or its scalar. We have not established that it does not. Freitag--Nagloo recall Murata's classification: an algebraic solution of PII exists only for integral parameter, and in that case the algebraic solution is unique and rational. Together with the $`t^3`$-support pattern of the Yablonskii--Vorob'ev polynomials, this identifies the algebraic (and rational) zero-initial locus as $`A\in3\mathbb Z`$. Eisenstein's theorem gives finite denominator support on this locus. The classical classification alone says nothing about whether a transcendental germ has only finitely many denominator primes. The arithmetic argument establishes the converse in this family by giving explicit first-obstructed progressions. No novelty is claimed for the classical locus, the rational solutions, or the Bäcklund transformation. Its specific assertion is the complete first-obstruction polynomial for the formal zero-initial-value family with an indeterminate forcing parameter, together with an explicit arithmetic progression of first bad primes for every rational parameter outside $`3\mathbb Z`$.
 
 The remaining priority question is whether an equivalent formula for this entire obstruction polynomial, including its normalization constant, is implicit in older coefficient or reduction results. The manuscript should not be described as globally priority-certified until that comparison has been completed by a specialist.
 
@@ -31,19 +32,21 @@ The remaining priority question is whether an equivalent formula for this entire
 
 - A. J. Guttmann, I. Jensen, J.-M. Maillard, and J. Pantone, *Is the full susceptibility of the square-lattice Ising model a differentially algebraic function?*, J. Phys. A: Math. Theor. 49 (2016), 504002. DOI: https://doi.org/10.1088/1751-8113/49/50/504002; arXiv:1607.04168.
 
-This paper gives examples of integer-coefficient differentially algebraic series whose reductions modulo primes or prime powers are algebraic. It is an important warning: algebraicity modulo $p^k$ by itself is not enough to force characteristic-zero algebraicity.
+This paper gives examples of integer-coefficient differentially algebraic series whose reductions modulo primes or prime powers are algebraic. It is an important warning: algebraicity modulo $`p^k`$ by itself is not enough to force characteristic-zero algebraicity.
 
 One displayed Tutte equation in that paper has the second derivative multiplied by
-$$
+
+```math
 6xH'(x)-10H(x)-qx.
-$$
-For the displayed branches with $H(0)=0$, this coefficient vanishes at $x=0$. Thus that displayed equation is not directly in the solved ordinary form required by Litt #1. This observation does **not** prove that the same series has no alternative ordinary rational ODE representation; no such exclusion is claimed here.
+```
+
+For the displayed branches with $`H(0)=0`$, this coefficient vanishes at $`x=0`$. Thus that displayed equation is not directly in the solved ordinary form required by Litt #1. This observation does **not** prove that the same series has no alternative ordinary rational ODE representation; no such exclusion is claimed here.
 
 ## 4. Algebraic power series and finite denominator support
 
 - Y. Bilu and A. Borichev, *Remarks on Eisenstein*, arXiv:1112.2290 (2011): https://arxiv.org/abs/1112.2290
 
-The Eisenstein theorem for algebraic power series implies that an algebraic series in $\mathbb Q[[t]]$ has coefficient denominators supported on a finite set of primes. In the arithmetic proof this is used to deduce transcendence from the explicit infinite-denominator statements.
+The Eisenstein theorem for algebraic power series implies that an algebraic series in $`\mathbb Q[[t]]`$ has coefficient denominators supported on a finite set of primes. In the arithmetic proof this is used to deduce transcendence from the explicit infinite-denominator statements.
 
 ## 5. General algebraization criteria
 
@@ -58,16 +61,16 @@ Kaneko--Ochiai (2003), Theorem 3, establishes a congruence for the Yablonskii--V
 
 ## v0.2.0: relation to the existing normalization and the new congruence sieve
 
-Kaneko--Ochiai work with $Y''=2Y^3-4xY+4n$.  Writing
-$y(t)=-\mu Y(\mu t)$, $\mu^3=-1/4$, converts their equation to
-$y''=2y^3+ty+n$.  The transformation matches the parameter and
+Kaneko--Ochiai work with $`Y''=2Y^3-4xY+4n`$.  Writing
+$`y(t)=-\mu Y(\mu t)`$, $`\mu^3=-1/4`$, converts their equation to
+$`y''=2y^3+ty+n`$.  The transformation matches the parameter and
 the zero-initial jet.  The main formula here is a polynomial in the
-forcing parameter $A$ for a fixed coefficient of a *formal initial-value*
+forcing parameter $`A`$ for a fixed coefficient of a *formal initial-value*
 solution.  Kaneko--Ochiai's modular congruence is indexed instead by
 the discrete rational-solution index.  The current proof does not assert
 that their formulas cannot be manipulated to recover the same obstruction.
 
 The new congruence classification for first-obstructed primes follows
-from the proved $H_p(A)$ factorization and elementary integer lifts;
+from the proved $`H_p(A)`$ factorization and elementary integer lifts;
 its density conclusion uses the prime number theorem in arithmetic
 progressions.  This is not a separate resolution of Litt Problem 1.
