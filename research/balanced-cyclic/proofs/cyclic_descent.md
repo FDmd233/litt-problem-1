@@ -48,7 +48,7 @@ Assume
 
 ```math
 0<\alpha_i<1/m\quad(1\leq i\leq r),\qquad
-N=\operatorname{lcm}\bigl(m,\operatorname{den}(\alpha_1),\ldots,\operatorname{den}(\alpha_r)\bigr).
+N=\mathrm{lcm}\bigl(m,\mathrm{den}(\alpha_1),\ldots,\mathrm{den}(\alpha_r)\bigr).
 \tag{1.3}
 ```
 
@@ -76,8 +76,7 @@ where
 F_j(x)={}_mF_{m-1}
 \left[
 \begin{matrix}
-\alpha_1+j/m,\ldots,\alpha_m+j/m\\
-(j+1)/m,\ldots,(j+m)/m\quad\text{with }1\text{ removed}
+\alpha_1+j/m,\ldots,\alpha_m+j/m\\ (j+1)/m,\ldots,(j+m)/m\quad\text{with }1\text{ removed}
 \end{matrix};x
 \right].
 \tag{2.2}

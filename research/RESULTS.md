@@ -34,7 +34,7 @@ The following records summarize additional developed results in their original r
 | L1-10 | Specified PVI positive-density integrality example and second-layer dormant/Witt descent. All-order return needs audit; positive-density integrality does not refute cofinite-prime integrality. |
 | L1-11, 14, 15 | Fixed-degree algebraization, curvature kernel and spectral/Hankel height criteria. These have uniform degree, precision and prime-weight hypotheses; no general cross-prime bridge follows. |
 | L1-16 / R31 | Polarized weight-one geometric systems of arbitrary rank, ordinary algebraic initial line: claimed algebraicity or $`O(p)`$ first bad coefficient at positive upper weighted density. Genuine compatible geometric realization and fixed-vector escape/Verschiebung are essential. |
-| L1-17 / R32 | High-rank adjoint initial values $`\operatorname{End}_0(V)`$ for simple connected monodromy. Fixed-tensor geometric argument; scalar line excluded. |
+| L1-17 / R32 | High-rank adjoint initial values $`\mathrm{End}_0(V)`$ for simple connected monodromy. Fixed-tensor geometric argument; scalar line excluded. |
 | L1-18 / R33 | Grassmann initial planes for full standard symplectic monodromy and certain same-side SL signatures. Crossing signatures not covered. |
 | L1-19, 32 | Weight-two rank-three cyclotomic models $`\theta^3-z(\theta+b)^3`$, $`b=1/3,2/3`$. Specified centers and weighted prime divergence, not arbitrary weight two. |
 | L1-20 / R34 | Primitive K3 weight-two Kuga–Satake approach. Actual relative crystalline-compatible embedding and strong divisibility, not merely complex flat embedding. |

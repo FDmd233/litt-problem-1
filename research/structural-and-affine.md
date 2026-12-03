@@ -4,7 +4,7 @@ Collected research arguments, 2 December 2026 (L1-30, 46–50). Substantially AI
 
 ## No algebraic solution for $`y'=y^d+t^m`$
 
-Let $`d\ge2,m\ge1`$ be integers. Suppose $`y`$ is algebraic over $`\mathbb C(t)`$ with $`n`$ conjugate branches. At a finite point, each pole branch has leading term $`c(t-a)^{-1/(d-1)}`$, $`c^{d-1}=-1/(d-1)`$, by balancing the derivative with $`y^d`$. Thus the coefficient of $`(t-a)^{-1}`$ in $`y^{d-1}`$ is either $`-1/(d-1)`$ or zero. The rational trace $`T=\operatorname{Tr}(y^{d-1})`$ has nonpositive finite residues.
+Let $`d\ge2,m\ge1`$ be integers. Suppose $`y`$ is algebraic over $`\mathbb C(t)`$ with $`n`$ conjugate branches. At a finite point, each pole branch has leading term $`c(t-a)^{-1/(d-1)}`$, $`c^{d-1}=-1/(d-1)`$, by balancing the derivative with $`y^d`$. Thus the coefficient of $`(t-a)^{-1}`$ in $`y^{d-1}`$ is either $`-1/(d-1)`$ or zero. The rational trace $`T=\mathrm{Tr}(y^{d-1})`$ has nonpositive finite residues.
 
 At infinity put $`s=m/d`$. Leading balance forces $`y=ct^s+h,\ c^d=-1,\ h=o(t^s)`$; the next balance gives $`h=(s/d)c^{2-d}t^{-(d-2)s-1}`$ plus lower terms. Consequently the coefficient of $`t^{-1}`$ in each branch of $`y^{d-1}`$ equals $`(d-1)s/d`$, and in $`T`$ it equals $`n(d-1)m/d^2>0`$. This coefficient of a rational function is the sum of the finite residues of $`T\,dt`$, a contradiction.
 

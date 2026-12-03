@@ -107,7 +107,7 @@ Reduce (2) modulo `p`. Write `L_0=N−p+1`, `β=(∂−\bar λ_N)^p(1)`. Then
 Since `Ψ_p` is linear over `F_p[[z]]`, its `e`-th power gives `β^e \bar v_N≡0 mod z^{L_0}`. The last coordinate of `v_N` is `1`, hence
 
 ```math
-\operatorname{ord}_z\beta\ge K:=\left\lceil L_0/e\right\rceil.
+\mathrm{ord}_z\,\beta\ge K:=\left\lceil L_0/e\right\rceil.
 \tag{3}
 ```
 

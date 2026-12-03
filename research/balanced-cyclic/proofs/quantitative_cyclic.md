@@ -19,9 +19,9 @@
 置
 
 ```math
- N=\operatorname{lcm}
-     \bigl(m,\operatorname{den}(\alpha_1),\ldots,
-                           \operatorname{den}(\alpha_m)\bigr).
+ N=\mathrm{lcm}
+     \bigl(m,\mathrm{den}(\alpha_1),\ldots,
+                           \mathrm{den}(\alpha_m)\bigr).
 ```
 
 **定理 A。** 对任意有理初值所给出的超越线性解 $`Y`$，存在一个单位剩余类 $`r\bmod N`$，使每个充分大的 $`p\equiv r\bmod N`$ 都在 $`Y`$ 的某个次数 $`\le mp-1`$ 处出现非 $`p`$-整系数。

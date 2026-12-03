@@ -26,8 +26,8 @@ m\alpha_i\notin\mathbb Z\quad(1\leq i\leq m).
 Write
 
 ```math
-N=\operatorname{lcm}(m,\operatorname{den}(\alpha_1),\ldots,
-\operatorname{den}(\alpha_m)).
+N=\mathrm{lcm}(m,\mathrm{den}(\alpha_1),\ldots,
+\mathrm{den}(\alpha_m)).
 ```
 
 For a nonintegral real number $`x`$, let $`\{x\}\in(0,1)`$ denote its fractional part. Define the following finite test:
@@ -71,7 +71,7 @@ Condition (1.1) is equivalent to
 \quad\text{for all }i,\ell.
 ```
 
-The hypergeometric monodromy group $`G\subset\operatorname{GL}_m(\mathbb C)`$ is therefore irreducible. This is the combination of Beukers–Heckman Proposition 3.2 and Proposition 3.3.
+The hypergeometric monodromy group $`G\subset\mathrm{GL}_m(\mathbb C)`$ is therefore irreducible. This is the combination of Beukers–Heckman Proposition 3.2 and Proposition 3.3.
 
 Under $`t=cz^m`$, one has $`\theta_t=\theta/m`$ and
 
@@ -192,7 +192,7 @@ For $`m=2,c=1,\alpha_1=0,\alpha_2=1/2`$, the equation is
 (1-z^2)Y''-2zY'=0.
 ```
 
-Its solutions include the algebraic constant $`1`$ and the transcendental $`\operatorname{arctanh}z`$. Thus the all-or-nothing conclusion fails in the resonant case, even though the finite-denominator implication proved for the full balanced family remains valid.
+Its solutions include the algebraic constant $`1`$ and the transcendental $`\mathrm{arctanh}\,z`$. Thus the all-or-nothing conclusion fails in the resonant case, even though the finite-denominator implication proved for the full balanced family remains valid.
 
 ## 8. Complete branch-by-branch classification, including resonant parameters
 
@@ -342,13 +342,13 @@ For $`m=2,c=1,\alpha=(0,1/2)`$,
 
 ```math
 F_0(x)=1,\qquad
-zF_1(z^2)=\operatorname{arctanh}z.
+zF_1(z^2)=\mathrm{arctanh}\,z.
 ```
 
 Thus $`I_{\mathrm{alg}}=\{0\}`$, $`C_1=g(0)`$, and the algebraic locus is exactly $`g(0)=0`$, a copy of $`\mathbb A^0`$. The normalized linear solution is
 
 ```math
-Y=1+C_1\operatorname{arctanh}z.
+Y=1+C_1\mathrm{arctanh}\,z.
 ```
 
 At $`C_1=0`$, $`g=0`$; at every nonzero rational $`C_1`$, $`g`$ is transcendental and has infinitely many denominator primes.

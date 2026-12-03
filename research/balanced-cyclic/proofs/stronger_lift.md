@@ -37,7 +37,7 @@ Only analyticity of $`\lambda`$ is needed in this lemma; boundedness is unnecess
 Consider
 
 ```math
-Y'=A(t)Y,\qquad A\in\operatorname{Mat}_r(\mathscr A_K).
+Y'=A(t)Y,\qquad A\in\mathrm{Mat}_r(\mathscr A_K).
 ```
 
 Assume its normalized fundamental matrix $`\Phi(0)=I_r`$ has entries in $`\mathscr A_K`$. This is the **full local convergence hypothesis**. Let
