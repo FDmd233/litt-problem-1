@@ -20,8 +20,9 @@ The problem page is listed as open as of 23 November 2026. The current repositor
 
 These sources already cover the classical rational solutions, coefficient formulas, and important modular/divisibility properties of the Yablonskii--Vorob'ev polynomials. In particular, Kaneko--Ochiai prove a congruence of the form
 
-\[ T_{mp+n}(x)\equiv x^{d_{mp+n}-d_n}T_n(x)\pmod p,
-\]
+$$
+T_{mp+n}(x)\equiv x^{d_{mp+n}-d_n}T_n(x)\pmod p,
+$$
 for their Yablonskii--Vorob'ev normalization (with the indices and degree convention as in their paper). This is a substantial modular reduction theorem and is directly relevant to the specializations used here. The present manuscript's candidate increment is a different object: the first nonintegral Taylor coefficient of the formal zero-initial solution with an indeterminate forcing parameter, normalized as a polynomial in that parameter. A complete comparison must translate the two normalizations and determine whether the Kaneko--Ochiai congruence, together with their coefficient formulas, already implies the displayed obstruction polynomial or its scalar. We have not established that it does not. Freitag--Nagloo recall Murata's classification: an algebraic solution of PII exists only for integral parameter, and in that case the algebraic solution is unique and rational. Together with the $t^3$-support pattern of the Yablonskii--Vorob'ev polynomials, this identifies the algebraic (and rational) zero-initial locus as $A\in3\mathbb Z$. Eisenstein's theorem gives finite denominator support on this locus. The classical classification alone says nothing about whether a transcendental germ has only finitely many denominator primes. The arithmetic argument establishes the converse in this family by giving explicit first-obstructed progressions. No novelty is claimed for the classical locus, the rational solutions, or the Bäcklund transformation. Its specific assertion is the complete first-obstruction polynomial for the formal zero-initial-value family with an indeterminate forcing parameter, together with an explicit arithmetic progression of first bad primes for every rational parameter outside $3\mathbb Z$.
 
 The remaining priority question is whether an equivalent formula for this entire obstruction polynomial, including its normalization constant, is implicit in older coefficient or reduction results. The manuscript should not be described as globally priority-certified until that comparison has been completed by a specialist.
@@ -33,9 +34,9 @@ The remaining priority question is whether an equivalent formula for this entire
 This paper gives examples of integer-coefficient differentially algebraic series whose reductions modulo primes or prime powers are algebraic. It is an important warning: algebraicity modulo $p^k$ by itself is not enough to force characteristic-zero algebraicity.
 
 One displayed Tutte equation in that paper has the second derivative multiplied by
-\[
+$$
 6xH'(x)-10H(x)-qx.
-\]
+$$
 For the displayed branches with $H(0)=0$, this coefficient vanishes at $x=0$. Thus that displayed equation is not directly in the solved ordinary form required by Litt #1. This observation does **not** prove that the same series has no alternative ordinary rational ODE representation; no such exclusion is claimed here.
 
 ## 4. Algebraic power series and finite denominator support

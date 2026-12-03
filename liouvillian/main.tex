@@ -71,8 +71,6 @@ A germ $h\in\PP$ is globally bounded if, on writing
 $h=\sum_{j\geq j_0}h_j s^j$ with $s=t^{1/e}$, all coefficients belong to a single number field $L$, are integral outside a finite set of finite places of $L$, and the Laurent series has positive convergence radius at every place of $L$. Convergence is understood after removing the finite principal part. Denote the set of such germs by $\BB$.
 \end{definition}
 
-
-
 This definition is independent of the chosen sufficiently divisible $e$ and of enlargement of $L$. Equivalently, after removing the principal part and multiplying by a fixed nonzero integer, a suitable integral rescaling of $s$ makes all coefficients algebraic integers; the series also converges at every archimedean embedding.
 
 \begin{theorem}[Differential-field rigidity]\label{thm:main}
@@ -88,7 +86,7 @@ This strengthens the Liouvillian statement for individual solutions: even if an 
 
 The affine-witness step belongs to the theory of differential subfields of Liouvillian extensions. See Srinivasan's Theorem~2.2(III) \cite{Sri17}, together with the corrigendum \cite{Sri17Corr} and subsequent work \cite{Sri20}. We give a self-contained Puiseux proof for the algebraically closed base and intermediate field used here; no strengthening of those structure theorems is claimed. Kumbhakar--Roy--Srinivasan give an affine-generator theorem in the connected Liouvillian Picard--Vessiot setting \cite[Theorem~4.4]{KRS}; their disconnected example is discussed after Lemma~\ref{lem:witness}.
 
-The arithmetic argument combines the Bombieri radius bound for $G$-function operators with reduction at the chosen formal branch. The $p$-curvature vanishes away from a summable set of rational primes. The applicable conclusion of Bost is the solvable-group theorem with this exceptional set, not the general Grothendieck--Katz conjecture.
+\emph{Proof outline.} After constant-field descent (Lemma~\ref{lem:constant-descent}), the affine-witness lemma produces a transcendental affine germ in the algebraically closed differential field of a putative counterexample. This germ is still globally bounded by Lemma~\ref{lem:field}. In Proposition~\ref{prop:affine}, the Bombieri radius bound gives nilpotent rank-two $p$-curvature; reduction at the chosen branch kills the remaining matrix entry. Bost's solvable-group theorem applies with a summable exceptional set. Finally, Lemma~\ref{lem:ordinary} supplies global boundedness for the finite-denominator ordinary ODE case.
 
 \section{Extracting a first-order affine equation}
 
