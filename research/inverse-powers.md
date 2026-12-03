@@ -8,9 +8,10 @@
 
 Let $`L=\partial_t^2+P(t)\partial_t+Q(t)`$ with $`P,Q\in K(t)`$, and let $`m`$ be a positive integer. Consider an actual ordinary scalar solution $`T(s)`$ of
 
+**(1)**
+
 ```math
 T'T'''+(1/m-2)(T'')^2+P(T)(T')^2T''+mQ(T)(T')^4=0
-\tag{1}
 ```
 
 at a center $`T(0)=t_0`$ where $`P,Q`$ are regular and $`T'(0)\ne0`$. This is a rational ordinary equation upon solving for $`T'''`$. If $`L`$ has nonzero $`p`$-curvature at infinitely many prime ideals, a fixed-prime integral $`T`$ is algebraic. The same implication holds if $`L`$ has a full algebraic horizontal basis. In particular it holds unconditionally when $`L`$ has an irregular singularity or an infinite local analytic monodromy, by the contrapositive of [Katz, Nilpotent connections and the monodromy theorem, Theorem 13.0](https://www.numdam.org/item/PMIHES_1970__39__175_0.pdf). No general Grothendieck–Katz theorem is assumed.

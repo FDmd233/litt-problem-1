@@ -18,9 +18,10 @@ L=D^m-c\prod_{i=1}^m(\theta+m\alpha_i),
 
 and assume
 
+**(1.1)**
+
 ```math
 m\alpha_i\notin\mathbb Z\quad(1\leq i\leq m).
-\tag{1.1}
 ```
 
 Write
@@ -55,11 +56,12 @@ The adjective “nonresonant” here means precisely (1.1), namely absence of in
 
 Consider
 
+**(2.1)**
+
 ```math
 \mathcal H=
 \prod_{\ell=1}^m\left(\theta_t+\frac{\ell}{m}-1\right)
 -t\prod_{i=1}^m(\theta_t+\alpha_i).
-\tag{2.1}
 ```
 
 Its lower parameters, including the implicit final $`1`$, are
@@ -100,13 +102,14 @@ Conversely, finite monodromy for a regular-singular equation implies algebraicit
 
 We have proved
 
+**(3.1)**
+
 ```math
 \exists\,Y\ne0\text{ algebraic for }L
 \quad\Longleftrightarrow\quad
 G\text{ finite}
 \quad\Longleftrightarrow\quad
 \text{every solution of }L\text{ is algebraic}.
-\tag{3.1}
 ```
 
 In particular the $`m`$ standard branches in cyclic_descent.md are simultaneously algebraic or simultaneously transcendental.
@@ -126,13 +129,14 @@ Primary source: F. Beukers and G. Heckman, *Monodromy for the hypergeometric fun
 
 For any rational initial jet of the logarithmic-derivative equation, normalize the associated linear solution by $`Y(0)=1`$. The proof of cyclic_descent.md, Theorem A, established the stronger implication
 
+**(5.1)**
+
 ```math
 g\text{ has finite denominator support}
 \quad\Longrightarrow\quad
 Y\text{ has finite denominator support}
 \quad\Longrightarrow\quad
 Y\text{ is algebraic}.
-\tag{5.1}
 ```
 
 If the test holds, every $`Y`$ is algebraic and therefore $`g=Y'/Y`$ is algebraic.
@@ -224,11 +228,12 @@ Let the initial jet of the logarithmic derivative be
 
 Let $`\mathcal B_j`$ denote the complete exponential Bell polynomial giving $`Y^{(j)}/Y`$ when $`Y'/Y=g`$. Put
 
+**(8.1)**
+
 ```math
 C_0=1,\qquad
 C_j=\frac{\mathcal B_j(x_0,\ldots,x_{j-1})}{j!}
 \quad(1\leq j<m).
-\tag{8.1}
 ```
 
 For example,
@@ -254,11 +259,12 @@ under a polynomial automorphism over $`\mathbb Q`$. It is therefore isomorphic t
 
 For an $`m`$-th root of unity $`\zeta`$, coefficient projection is
 
+**(8.2)**
+
 ```math
 \Pi_jY(z)=\frac1m\sum_{\ell=0}^{m-1}
 \zeta^{-j\ell}Y(\zeta^\ell z)
 =C_jz^jF_j(cz^m).
-\tag{8.2}
 ```
 
 If $`Y`$ is algebraic, every term and hence the finite sum in (8.2) is algebraic. For $`C_j\ne0`$, division by $`C_jz^j`$ and the finite change $`x=cz^m`$ then make $`F_j(x)`$ algebraic. Conversely, if every active branch is algebraic, their finite sum $`Y`$ is algebraic. Thus (3) and (4) are equivalent.
@@ -278,13 +284,14 @@ B=((j+\ell)/m)_{\ell=1}^{m}.
 
 All parameters lie in $`\mathbb Q\setminus\mathbb Z_{\leq0}`$, and $`B`$ includes exactly one $`1`$. Write $`\langle x\rangle\in(0,1]`$ for the representative of $`x\bmod\mathbb Z`$. The exact ordering needed in resonant cases is
 
+**(8.3)**
+
 ```math
 x\preceq y
 \quad\Longleftrightarrow\quad
 \langle x\rangle<\langle y\rangle
 \quad\text{or}\quad
 \bigl(\langle x\rangle=\langle y\rangle\ \text{and }x\geq y\bigr).
-\tag{8.3}
 ```
 
 Let $`d`$ be the least common multiple of the denominators in $`A,B`$. For every $`a\in\{1,\ldots,d\}`$ coprime to $`d`$, sort the signed multiset
@@ -324,6 +331,8 @@ When $`0\in I_{\mathrm{alg}}`$, choose arbitrary rational values for $`C_j`$ at 
 
 Equivalently one may write the algebraic solutions directly as
 
+**(8.4)**
+
 ```math
 g(z)=
 \frac{d}{dz}\log\!\left(
@@ -331,7 +340,6 @@ F_0(cz^m)+
 \sum_{\substack{j\in I_{\mathrm{alg}}\\j>0}}
 C_jz^jF_j(cz^m)
 \right).
-\tag{8.4}
 ```
 
 The expression inside the logarithmic derivative has constant term one; the logarithm is only notation for its derivative divided by itself.

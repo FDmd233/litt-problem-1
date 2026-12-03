@@ -48,9 +48,10 @@ v=(f_1,\ldots,f_{r-1},1)^T,\qquad f_i\in\mathcal O_K[[t]],
 
 be a formal projective horizontal solution, meaning
 
+**(2.1)**
+
 ```math
 v'=Av-\lambda v,\qquad \lambda=(Av)_r.
-\tag{2.1}
 ```
 
 **Theorem 2.** The unique linear horizontal vector
@@ -61,9 +62,10 @@ Y(t)=\Phi(t)v(0)
 
 has integral coefficients. More precisely,
 
+**(2.2)**
+
 ```math
 Y=u v,\qquad u(0)=1,\qquad u\in1+t\mathcal O_K[[t]].
-\tag{2.2}
 ```
 
 **Proof.** First solve $`u'=\lambda u`$, $`u(0)=1`$ formally. Equation (2.1) shows $`(uv)'=Auv`$, so formal uniqueness gives $`uv=\Phi v(0)`$. In particular, the last component of this analytic vector equals $`u`$. Thus $`u\in\mathscr A_K`$. Each $`f_i`$ belongs to $`\mathscr A_K`$, so $`\lambda=(Av)_r`$ is analytic on the whole open unit disc. Lemma 1 makes $`u`$ and its reciprocal integral. Consequently all components of $`Y=uv`$ are integral. $`\square`$
@@ -76,16 +78,18 @@ The proof applies to any chosen coordinate that is a unit initially, after reord
 
 Here is an explicit version of Dwork's argument. Suppose $`K`$ has an isometric automorphism $`\sigma`$, $`q>1`$ is a power of its residue characteristic, and there is an analytic matrix $`F(t)`$, with $`F(0)`$ invertible, satisfying
 
+**(3.1)**
+
 ```math
 F'=AF-q t^{q-1}F\,\sigma(A)(t^q).
-\tag{3.1}
 ```
 
 If $`\Phi(0)=I`$ is the formal fundamental matrix, uniqueness implies
 
+**(3.2)**
+
 ```math
 \Phi(t)=F(t)\,\sigma(\Phi)(t^q)\,F(0)^{-1}.
-\tag{3.2}
 ```
 
 The usual local existence theorem supplies a positive convergence radius $`R`$. Because $`\sigma`$ is isometric, the right side of (3.2) converges on every disc of radius less than $`\min(1,R^{1/q})`$. Iteration makes the radius at least $`R^{1/q^j}`$ for every $`j`$, hence at least one. This proves full local convergence. No integrality of the entries of $`F`$, and no unit-root condition on its determinant, is required.

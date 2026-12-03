@@ -39,10 +39,11 @@ u'=\lambda u,\qquad u(0)=1,\qquad u=\sum_{n\ge0}u_nz^n,
 
 then
 
+**(S)**
+
 ```math
 v_p(u_n)\ \ge\ \lfloor n/p\rfloor-v_p(n!)
 =-\sum_{j\ge2}\lfloor n/p^j\rfloor.
-\tag{S}
 ```
 
 In particular, `u_n` is p-integral for every `0≤n<p²`.
@@ -76,26 +77,29 @@ This argument does **not** assert that `u` is p-integral to all orders.
 
 **Theorem B.** Suppose only the coefficients of all `f_i` through degree `N≥p−1` are p-integral. Assume `Ψ_p^e=0`. Set
 
+**(B)**
+
 ```math
 M=\min\!\left\{p^2-1,\ p-1+\left\lceil\frac{N-p+1}{e}\right\rceil\right\}.
-\tag{B}
 ```
 
 Then all coefficients of the normalized lift `Y` through degree `M` are p-integral.
 
 **Proof.** Let `v_N` be the degree-`N` truncation of `v`, keeping its last coordinate identically `1`, and put `λ_N=(Av_N)_r`. Both are integral formal series. Because `v_N−v=O(z^{N+1})` and `λ_N−λ=O(z^{N+1})`,
 
+**(1)**
+
 ```math
 \nabla v_N=-\lambda_Nv_N+R,
 \qquad R\in z^N Z_p[[z]]^r.
-\tag{1}
 ```
 
 Inductively, application of `∇` lowers the order of an error term by at most one. Therefore
 
+**(2)**
+
 ```math
 \nabla^p v_N=(\partial-\lambda_N)^p(1)v_N+O(z^{N-p+1}).
-\tag{2}
 ```
 
 Reduce (2) modulo `p`. Write `L_0=N−p+1`, `β=(∂−\bar λ_N)^p(1)`. Then
@@ -106,24 +110,27 @@ Reduce (2) modulo `p`. Write `L_0=N−p+1`, `β=(∂−\bar λ_N)^p(1)`. Then
 
 Since `Ψ_p` is linear over `F_p[[z]]`, its `e`-th power gives `β^e \bar v_N≡0 mod z^{L_0}`. The last coordinate of `v_N` is `1`, hence
 
+**(3)**
+
 ```math
 \mathrm{ord}_z\,\beta\ge K:=\left\lceil L_0/e\right\rceil.
-\tag{3}
 ```
 
 Write `\bar λ_N=Σ_{j≥0}a_jz^j`. The scalar p-curvature formula gives, up to a sign irrelevant here,
 
+**(4)**
+
 ```math
 \beta=\pm\sum_{j\ge0}
 \bigl(a_j^p-a_{p(j+1)-1}\bigr)z^{pj}.
-\tag{4}
 ```
 
 Set `T=K+p−1`. If `p(j+1)−1<T`, then `pj<K`, and (3)–(4) imply the relation
 
+**(5)**
+
 ```math
 a_{p(j+1)-1}=a_j^p.
-\tag{5}
 ```
 
 One can consequently extend the first `T` coefficients `a_0,...,a_{T−1}` to a formal series `\lambda^* mod p` satisfying (5) for **every** `j`: process coefficient indices in increasing order; at index `m≡p−1 mod p`, prescribe the coefficient from the already chosen index `(m+1)/p−1`; all other new coefficients are free. Compatibility at already fixed indices is exactly what was just checked.

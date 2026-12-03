@@ -8,10 +8,12 @@
 
 令 $`m\ge2`$、$`c\in\mathbb Q^\times`$、$`\alpha_1,\ldots,\alpha_m\in\mathbb Q`$，取
 
+**(1)**
+
 ```math
  L=D^m-cP(\theta),\qquad
  P(T)=\prod_{i=1}^m(T+m\alpha_i),\qquad \theta=zD,
- \quad D=d/dz.                                         \tag{1}
+ \quad D=d/dz.
 ```
 
 其最高导数系数为 $`1-cz^m`$，故0为普通点。令 $`g=Y'/Y`$、$`Y(0)=1`$；对应的普通标量方程为 cyclic_descent.md 中阶数 $`m-1`$ 的对数导数方程。
@@ -28,8 +30,10 @@
 
 对任意有理初始 jet 所给出的超越对数导数解 $`g`$，存在这样的剩余类，使每个充分大的 $`p\equiv r\bmod N`$ 都在次数
 
+**(2)**
+
 ```math
-          \le (m^2-m+1)p+m-3 \ \le m^2p                \tag{2}
+          \le (m^2-m+1)p+m-3 \ \le m^2p
 ```
 
 处出现非 $`p`$-整系数。例外素数仅有有限个；该剩余类的素数具有自然密度 $`1/\varphi(N)`$。
@@ -38,10 +42,12 @@
 
 **定理 B：初值无关的版本。** 若下述零分支
 
+**(3)**
+
 ```math
  F_0(x)={}_mF_{m-1}
  \left(\alpha_1,\ldots,\alpha_m;
-                    1/m,2/m,\ldots,(m-1)/m;x\right)     \tag{3}
+                    1/m,2/m,\ldots,(m-1)/m;x\right)
 ```
 
 非代数，则定理 A 中用于 $`g`$ 的剩余类可以只依赖方程。对于每个有理初始 jet，均有同一个剩余类上的 (2)；因而这些 $`g`$ 全部超越。
@@ -52,10 +58,12 @@
 
 设
 
+**(4)**
+
 ```math
  F(x)=\sum_{n\ge0}b_nx^n,\qquad
  b_n=\frac{\prod_{i=1}^q(\gamma_i)_n}
-             {\prod_{j=1}^q(\beta_j)_n},                 \tag{4}
+             {\prod_{j=1}^q(\beta_j)_n},
 ```
 
 其中各参数属于 $`\mathbb Q\setminus\mathbb Z_{\le0}`$，且底参数为正。令 $`N`$ 是公共分母。用 $`\langle x\rangle\in(0,1]`$ 表示模整数的代表，定义 Christol 次序
@@ -69,9 +77,11 @@
 
 对 $`1\le A\le N`$、$`(A,N)=1`$，置
 
+**(5)**
+
 ```math
  \xi(A,x)=\#\{i:A\gamma_i\preceq x\}
-           -\#\{j:A\beta_j\preceq x\}.                  \tag{5}
+           -\#\{j:A\beta_j\preceq x\}.
 ```
 
 Christol 判据断言：$`F`$ 全局有界当且仅当全部 $`\xi(A,x)\ge0`$。
@@ -80,34 +90,41 @@ Christol 判据断言：$`F`$ 全局有界当且仅当全部 $`\xi(A,x)\ge0`$。
 **引理 2.1。** 若 (4) 不全局有界，则存在固定 $`A`$ 和一个底参数 $`\beta_*`$，使每个充分大的
 $`p\equiv A^{-1}\bmod N`$ 上，都存在 $`1\le n_p\le p`$ 满足
 
+**(6)**
+
 ```math
-                         v_p(b_{n_p})<0.              \tag{6}
+                         v_p(b_{n_p})<0.
 ```
 
 若底参数中唯一的整数是1，则可取 $`n_p<p`$。
 
 **证明。** 某个 $`\xi(A,x)`$ 为负。按 Christol 次序排列有限参数集，第一次出现负值的事件必包含一个底参数，所以可固定 $`\beta_*`$ 使
 
+**(7)**
+
 ```math
-                         \xi(A,A\beta_*)<0.            \tag{7}
+                         \xi(A,A\beta_*)<0.
 ```
 
 对每个参数 $`\gamma`$ 及上述剩余类内的大素数，令
 $`\rho_p(\gamma)\in\{0,\ldots,p-1\}`$ 是 $`-\gamma\bmod p`$ 的代表。准确公式为
 
+**(8)**
+
 ```math
                  \rho_p(\gamma)=p\langle A\gamma\rangle-\gamma.
-                                                               \tag{8}
 ```
 
 它是整数，因为 $`pA\equiv1\bmod N`$。对固定的非整数参数，$`p`$ 足够大时右侧位于 $`[0,p-1]`$；对正整数参数，它就是 $`p-\gamma`$。
 
 这些 $`\rho_p`$ 的排序恰是 Christol 次序：不同分数部分之间的间距至少 $`1/N`$，乘 $`p`$ 后超过全部固定参数差；相等分数部分时，(8) 按 $`-\gamma`$ 排序。因此
 
+**(9)**
+
 ```math
  \rho_p(\gamma)\le\rho_p(\beta_*)
              \quad\Longleftrightarrow\quad
-                       A\gamma\preceq A\beta_* .        \tag{9}
+                       A\gamma\preceq A\beta_* .
 ```
 
 取 $`n_p=\rho_p(\beta_*)+1\le p`$。长度至多 $`p`$ 的 Pochhammer 乘积中至多有一个 $`p`$ 因子；若有，它就是
@@ -119,11 +136,13 @@ $`\rho_p(\gamma)\in\{0,\ldots,p-1\}`$ 是 $`-\gamma\bmod p`$ 的代表。准确�
 
 其赋值恰为1，因为 $`\langle A\gamma\rangle`$ 的分子、分母均为固定的非零整数，并且 $`p`$ 足够大。故
 
+**(10)**
+
 ```math
  v_p(b_{n_p})
   =\#\{i:\rho_p(\gamma_i)<n_p\}
     -\#\{j:\rho_p(\beta_j)<n_p\}
-  =\xi(A,A\beta_*)<0.                                   \tag{10}
+  =\xi(A,A\beta_*)<0.
 ```
 
 若底参数唯一整数为1，所有整数顶参数都为正整数，因而至少为1。在 $`x=A`$ 处，所有顶、底参数均已被 (5) 计入，故 $`\xi(A,A)=0`$。所以负值见证不可能是 $`\beta_*=1`$，必为非整数。此时 $`\langle A\beta_*\rangle<1`$，由 (8) 得大素数上 $`n_p<p`$。证毕。
@@ -145,17 +164,21 @@ $`\rho_p(\gamma)\in\{0,\ldots,p-1\}`$ 是 $`-\gamma\bmod p`$ 的代表。准确�
 
 每个线性解唯一分解为
 
+**(11)**
+
 ```math
- Y(z)=\sum_{j=0}^{m-1}C_jz^jF_j(cz^m),                  \tag{11}
+ Y(z)=\sum_{j=0}^{m-1}C_jz^jF_j(cz^m),
 ```
 
 其中
+
+**(12)**
 
 ```math
  F_j(x)=\sum_{n\ge0}b_{j,n}x^n,\qquad
  b_{j,n}=
  \frac{\prod_{i=1}^m(\alpha_i+j/m)_n}
-      {\prod_{\ell=1}^m((j+\ell)/m)_n}.                 \tag{12}
+      {\prod_{\ell=1}^m((j+\ell)/m)_n}.
 ```
 
 底参数正，恰有一个整数1，其余模整数的分数部分互异。各 $`F_j`$ 的标准超几何算子在0的局部指数互异模整数，且均为有理数；因此0处局部单值有限阶。
@@ -171,8 +194,10 @@ $`\rho_p(\gamma)\in\{0,\ldots,p-1\}`$ 是 $`-\gamma\bmod p`$ 的代表。准确�
 再排除 $`C_jc`$ 的有限个分母及分子素数，(11) 在指数
 $`j+mn_p`$ 的系数恰为 $`C_jc^{n_p}b_{j,n_p}`$，没有其他分支混入。因此该系数非整，而
 
+**(13)**
+
 ```math
-                      j+mn_p\le mp-1.                 \tag{13}
+                      j+mn_p\le mp-1.
 ```
 
 这证明线性结论。若 $`Y(0)=1`$，则 $`C_0=1`$ 恒定。因此只要 $`F_0`$ 非代数，就始终可使用零分支的同一个 Christol 见证，剩余类与任何初始 jet 无关。
@@ -201,10 +226,11 @@ $`y,Dy,\ldots,D^{m-1}y`$ 为基。$`D`$ 是 $`M`$ 上的连接算子，其 $`p`$
 
 结合模关系 $`D^my=cP(\theta)y`$，归纳得到
 
+**(14)**
+
 ```math
                  D^{km}y=
                  c^k\prod_{\ell=0}^{k-1}P(\theta+\ell m)y.
-                                                               \tag{14}
 ```
 
 取 $`k=p`$。每个 $`m\alpha_i\bmod p`$ 属于 $`\mathbb F_p`$，且
@@ -231,15 +257,19 @@ Weyl 代数恒等式
 
 因此
 
+**(15)**
+
 ```math
                      (1-cz^m)^pD^{mp}y=0,
-                     \qquad D^{mp}y=0.                 \tag{15}
+                     \qquad D^{mp}y=0.
 ```
 
 $`D^{mp}`$ 与 $`D`$ 交换，故它也杀死全部基元素。因此
 
+**(16)**
+
 ```math
-                            \boxed{\Psi_p^m=0}          \tag{16}
+                            \boxed{\Psi_p^m=0}
 ```
 
 在整个循环模上成立。通常标量解的伴随系统是其对偶；曲率在对偶下取负转置，所以同一幂零指数界对所用伴随系统成立。这一证明适用于所有 balanced 参数，包括可约和终止情形。
@@ -256,8 +286,10 @@ $`D^{mp}`$ 与 $`D`$ 交换，故它也杀死全部基元素。因此
 对阶数 $`m`$ 的伴随系统，正规化射影坐标为
 $`R_1,\ldots,R_{m-1}`$。若 $`g`$ 整至次数 $`N_g`$，则这些坐标均整至
 
+**(17)**
+
 ```math
-                            N_v=N_g-(m-2).              \tag{17}
+                            N_v=N_g-(m-2).
 ```
 
 这是固定次求导造成的全部损失；乘法不损失已知精度。
@@ -265,10 +297,11 @@ $`R_1,\ldots,R_{m-1}`$。若 $`g`$ 整至次数 $`N_g`$，则这些坐标均整�
 R5 projective_linear_bridge.md 的 Theorem B 说：当曲率满足
 $`\Psi_p^e=0`$，射影坐标整至 $`N_v\ge p-1`$ 时，归一化线性提升整至
 
+**(18)**
+
 ```math
  M=\min\left\{p^2-1,\quad
        p-1+\left\lceil\frac{N_v-p+1}{e}\right\rceil\right\}.
-                                                               \tag{18}
 ```
 
 由 (16) 可取 $`e=m`$。现在取
