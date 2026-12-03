@@ -1,3 +1,7 @@
+# Manuscript corrections
+
+The Liouvillian manuscript v0.2.1 spells out the localized tensor-product step in the Puiseux descent and the nondegeneracy conditions used in the constant-field argument. In the Painlevé II manuscript, the signs in the third Bäcklund step are made explicit. The stated theorem scopes are unchanged.
+
 # v0.2.0 - 23 November 2026
 
 Added a theorem characterizing, for every reduced rational parameter, the eventual prime congruence classes where the first Painleve II obstruction vanishes. The resulting density of first-obstructed primes is explicit; two formulas count the residue classes depending on divisibility of the numerator by 3. The b=1 and b=2 cases are settled separately. A new independent arithmetic checker tests the congruence criterion across parameter families and primes.

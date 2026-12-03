@@ -46,7 +46,7 @@ we determine the first possible denominator obstruction at every prime $p>3$ as 
 \[
  C_p A\prod_{j=1}^{r}(A^2-9j^2),
 \]
-with an explicit nonzero constant $C_p\in\F_p^*$. Consequently, for every $p$-integral parameter, the first coefficient that can fail to be $p$-integral is completely classified. In particular, for $A=1$, every prime other than $3$ occurs in a Taylor-coefficient denominator, and its first occurrence is exactly at degree $p$ or $p+1$ according to the residue class of $p$ modulo $6$, with valuation $-1$. For rational $A=a/b$, the first obstruction is eventually determined solely by the residue class of $p$ modulo $3b$ when $b\ge3$, and by $p$ modulo $6$ when $b=2$. We obtain the exact natural density of first-obstruction primes, alongside an arithmetic proof of the finite-denominator classification for this zero-initial family. The unrestricted Lam--Litt problem remains open.
+with an explicit nonzero constant $C_p\in\F_p^*$. Consequently, for every $p$-integral parameter, the first coefficient that can fail to be $p$-integral is completely classified. In particular, for $A=1$, every prime other than $3$ occurs in a Taylor-coefficient denominator, with valuation $-1$ at its first occurrence. The first degree is $2$ at $p=2$, and $p$ or $p+1$ for $p>3$ according to its residue class modulo $6$. For rational $A=a/b$, the first obstruction is eventually determined solely by the residue class of $p$ modulo $3b$ when $b\ge3$, and by $p$ modulo $6$ when $b=2$. We obtain the exact natural density of first-obstruction primes, alongside an arithmetic proof of the finite-denominator classification for this zero-initial family. The unrestricted Lam--Litt problem remains open.
 \end{abstract}
 
 \maketitle
@@ -184,7 +184,7 @@ For the second transform, $\varepsilon=1$ and $\beta=\alpha+2$, so $c=-(\alpha+3
 \[
  2u^2+2u'+t=-(2\alpha+5)t+O(t^4).
 \]
-This has a unit leading coefficient. The third transform is in $R((t))$; its leading $-t^{-1}$ term cancels the pole of $-u$. The support remains in $t^{-1}R((t^3))$, so a regular result has no constant or linear term. It is therefore the unique zero-initial solution at parameter $\alpha+3$, as claimed.
+This has a unit leading coefficient. The third transform is in $R((t))$. In its defining expression, $-u=-t^{-1}+O(t^2)$ and $-(2\alpha+5)/(2u^2+2u'+t)=t^{-1}+O(t^2)$, so the poles cancel. The support remains in $t^{-1}R((t^3))$, so a regular result has no constant or linear term. It is therefore the unique zero-initial solution at parameter $\alpha+3$, as claimed.
 \end{proof}
 
 Starting with $y_0=0$ and iterating Lemma~\ref{lem:BT}, we obtain, for every $j\ge1$,
@@ -365,7 +365,7 @@ has $2\lfloor p/6\rfloor+1$ distinct roots, giving the second claim.
 
 \subsection{Congruence classes of obstructed primes}
 
-For a rational parameter $a/b$ in lowest terms, a prime $p\nmid b$
+For a rational parameter $a/b$ in lowest terms, a prime $p>3$ with $p\nmid b$
 is called \emph{first-obstructed} if the coefficient at the first
 possible obstruction index $n_*(p)$ has valuation $-1$.  Otherwise
 that coefficient is $p$-integral; the word ``otherwise'' makes no
@@ -448,8 +448,7 @@ two unit lifts modulo $3b$ by the Chinese remainder theorem.
 Distinct $j$ again give distinct classes.  This gives the
 second line of \eqref{eq:residue-count}.
 
-The prime number theorem in arithmetic progressions gives
-\eqref{eq:delta}.  Positivity follows from the avoidance class
+The prime number theorem in arithmetic progressions gives each unit class density $1/\varphi(3b)$ relative to the primes (the limiting fraction of primes up to $x$ as $x\to\infty$), and hence gives \eqref{eq:delta}.  Positivity follows from the avoidance class
 constructed in the proof of Theorem~\ref{thm:rational-parameter}:
 that class contains arbitrarily large first-obstructed primes and
 therefore is disjoint from $\mathcal R_{a,b}$.
@@ -477,8 +476,7 @@ $\ell=0$ would require $6\mid a$, impossible for odd $a$).
 The size inequality forces $\ell=-\operatorname{sgn}(a)$;
 the remaining congruence is $p\equiv|a|\pmod6$.
 Conversely, if this congruence holds, then $|a|\ge c$ and
-$|a+\ell p|=p-|a|\le p-c$, giving a root.  Dirichlet's
-theorem on primes modulo $6$ gives the densities.
+$|a+\ell p|=p-|a|\le p-c$, giving a root.  The prime number theorem in arithmetic progressions modulo $6$ then gives the stated natural densities relative to the primes.
 \end{proof}
 
 For example, the first-obstructed primes for $A=1/2$ are
@@ -489,7 +487,7 @@ $A=3/7$ the density is $2/3$.  These are densities of first-obstructed
 primes, not assertions about all subsequent denominator occurrences.
 
 \begin{remark}
-The qualitative equivalence in Theorem~\ref{thm:rational-parameter} is consistent with, and can also be recovered from, the classical algebraic-solution classification. Murata's result states that an algebraic solution of $P_{II}(A)$ exists only for integral $A$, and in that case the algebraic solution is unique and rational; this formulation is recalled in Freitag--Nagloo \cite[Section~3]{FreitagNagloo}. The Yablonskii--Vorob'ev polynomials have the support pattern $Q_n(t)=t^{\delta_n}P_n(t^3)$, where $\delta_n=1$ for $n\equiv1\pmod3$ and $\delta_n=0$ otherwise, with $P_n(0)\ne0$; see \cite{KanekoOchiai}. The rational solution is $r_n=(\log(Q_{n-1}/Q_n))'$. If $n\equiv0\pmod3$, both $Q_n$ and $Q_{n-1}$ are units in $\mathbb C[[t^3]]$, so $r_n=O(t^2)$. If $n\equiv1$ or $2\pmod3$, exactly one of $Q_n,Q_{n-1}$ has a simple factor $t$, and $r_n$ has a pole at $0$. Hence the unique rational solution has a regular zero 1-jet at $t=0$ exactly when $A\in3\mathbb Z$. We include the direct arithmetic proof above because it supplies explicit progressions of primes and the exact first bad coefficient.
+The parameter locus $3\mathbb Z$ can be identified classically for algebraic solutions, independently of the denominator calculation. Murata's result states that an algebraic solution of $P_{II}(A)$ exists only for integral $A$, and in that case the algebraic solution is unique and rational; this formulation is recalled in Freitag--Nagloo \cite[Section~3]{FreitagNagloo}. The Yablonskii--Vorob'ev polynomials have the support pattern $Q_n(t)=t^{\delta_n}P_n(t^3)$, where $\delta_n=1$ for $n\equiv1\pmod3$ and $\delta_n=0$ otherwise, with $P_n(0)\ne0$; see \cite{KanekoOchiai}. For $n>0$ the rational solution is $r_n=(\log(Q_{n-1}/Q_n))'$; use $y_{-n}=-y_n$ and $y_0=0$ for the other integers. If $n\equiv0\pmod3$, both $Q_n$ and $Q_{n-1}$ are units in $\mathbb C[[t^3]]$, so $r_n=O(t^2)$. If $n\equiv1$ or $2\pmod3$, exactly one of $Q_n,Q_{n-1}$ has a simple factor $t$, and $r_n$ has a pole at $0$. Hence the unique rational solution has a regular zero 1-jet at $t=0$ exactly when $A\in3\mathbb Z$. This identifies the algebraic locus and, by Eisenstein, gives finite denominator support on that locus. Outside it, the classical classification alone does not imply infinitely many denominator primes. The arithmetic obstruction theorem above proves that converse and specifies the first bad coefficient on the indicated progressions.
 
 The finite-denominator classification is restricted to the zero-initial-value family centered at $t=0$. It is not a classification for arbitrary initial jets of Painlev\'e II, and it does not imply the unrestricted Lam--Litt conjecture. By the Eisenstein theorem for algebraic power series, the infinite denominator support for $A\notin3\Z$ also implies that $y_A$ is transcendental over $\Q(t)$; see \cite{BiluBorichev}.
 \end{remark}
@@ -508,7 +506,7 @@ for every prime $p$.
 \end{corollary}
 
 \begin{proof}
-If $A\in3\Z$, Theorem~\ref{thm:rational-parameter} gives $y_A\in\Z[1/N][[t]]$, so (i) and (ii) hold. Condition (iii) follows by taking $\omega(p)=p^2$ for primes $p\nmid N$ and $\omega(p)=0$ for primes $p\mid N$. The latter choice is valid because the constant coefficient is zero, and changing finitely many values does not affect the limit.
+If $A\in3\Z$, the Bäcklund construction in the proof of Theorem~\ref{thm:rational-parameter} gives a rational function in $\Z[1/N][[t]]$, so (i) and (ii) hold. Condition (iii) follows by taking $\omega(p)=p^2$ for primes $p\nmid N$ and $\omega(p)=0$ for primes $p\mid N$. The latter choice is valid because the constant coefficient is zero, and changing finitely many values does not affect the limit.
 
 If $A\notin3\Z$, Theorem~\ref{thm:rational-parameter} gives an arithmetic progression containing infinitely many primes for which the first nonintegral coefficient occurs at degree $p$ or $p+1$. Any function with $\omega(p)/p\to\infty$ eventually has $\omega(p)>p+1$ for every sufficiently large prime. Hence (iii) fails. The same theorem gives infinitely many denominator primes, so (ii) fails; the Eisenstein theorem for algebraic power series then shows that (i) fails as well.
 \end{proof}
@@ -524,6 +522,7 @@ The unrestricted Lam--Litt problem allows arbitrary order and arbitrary rational
 \section*{Acknowledgements and AI-use disclosure}
 AI tools were used for exploratory mathematical work, symbolic and exact-arithmetic checks, literature triage, and editorial assistance. The human author is responsible for checking the arguments and for the final mathematical content. The verification script included with this paper is supplementary evidence and is not a substitute for the proofs.
 
+\enlargethispage{2\baselineskip}
 \begin{thebibliography}{9}
 
 \bibitem{LamLitt}

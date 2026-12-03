@@ -36,6 +36,6 @@ The proof also gives the finite-denominator criterion $A\in3\mathbb Z$ for this 
 - [Research directions](RESEARCH_ROADMAP.md) | [Release notes](RELEASE_NOTES.md)
 - [AI-use disclosure](AI_ASSISTANCE.md) | [Citation metadata](CITATION.cff)
 
-Run `make verify` for exact computations and SHA checks, or `make pdf` to rebuild the manuscript with TeX Live and `latexmk`. Continuous integration performs both mathematical script checks and a LaTeX build. The computations check finite instances; the all-prime assertions are proved in the manuscript.
+Run `make verify` for the exact-arithmetic checks and SHA-256 verification, or `make pdf` to rebuild both manuscripts into `.build/` with TeX Live and `latexmk`. The rebuild leaves the committed PDFs unchanged. Continuous integration runs both checks. The computations check finite instances; the all-prime assertions are proved in the manuscript.
 
 This is a complete result for **one special nonlinear family** related to Litt Problem 1, not a solution of the unrestricted problem for arbitrary ordinary rational ODEs.

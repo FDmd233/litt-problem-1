@@ -10,14 +10,14 @@ For an ordinary rational ODE with rational initial jet, let (A) denote algebraic
 
 | Result | Evidence and scope |
 |---|---|
-| Arbitrary-order Liouvillian solution and differential-field rigidity (L1-01, 34, 35) | [Latest PDF](../liouvillian/main.pdf), [source](../liouvillian/main.tex). The v0.2.0 manuscript uses independent Puiseux descent, globally bounded germs and solvable-group p-curvature. The intermediate-field lemma, constant-field descent and arithmetic argument require independent expert review. It does not establish the general superlinear-window claim. |
+| Arbitrary-order Liouvillian solution and differential-field rigidity (L1-01, 34, 35) | [Latest PDF](../liouvillian/main.pdf), [source](../liouvillian/main.tex). The v0.2.1 manuscript uses independent Puiseux descent, globally bounded germs and solvable-group p-curvature. The intermediate-field lemma, constant-field descent and arithmetic argument require independent expert review. It does not establish the general superlinear-window claim. |
 | Painlevé II zero-initial family (L1-05) | [Latest PDF](../paper/main.pdf), [source](../paper/main.tex), [checks](../verification/verify_pii_obstruction.py). For \(y''=2y^3+ty+A\), zero initial jet, the three conditions are equivalent precisely at \(A\in3\mathbb Z\). The manuscript includes exact first-obstruction polynomial and density classification. |
 | Balanced cyclic hypergeometric family (L1-61) | [Proof collection](balanced-cyclic/README.md). Every rational initial jet at the specified ordinary center, every order, with finite classification including resonance and termination and a positive-density linear bad window. Specialist audit pending. |
 | Projective-to-linear bridge (L1-12) | [Finite-window proof](balanced-cyclic/prior_selected/R5_projective_linear_bridge.md) and [full-disc strengthening](balanced-cyclic/proofs/stronger_lift.md). Nilpotent curvature of exponent \(e\) gives the stated finite lift \(\min(p^2-1,p-1+\lceil(N-p+1)/e\rceil)\); full-disc convergence is a separate hypothesis for all-order lifting. |
 | Inverse-power clock equations (L1-26) | [Proof draft](inverse-powers.md). Rank-two rational linear source, ordinary nonlinear time equation; all-rank extension requires additional primitive/state integrality. |
 | Structural and affine results (L1-30, 46–50) | [Detailed note](structural-and-affine.md). No-algebraic-solution and linear-observation results, fixed-observation precision, and exact affine/Euler reduction. The cubic denominator problem and the general superlinear-window problem remain open. |
 
-The Painlevé II and Liouvillian PDF, TeX, and existing verification files are unchanged. The current Liouvillian manuscript is later than the earlier Srinivasan-dependent proof draft; the latter is not substituted for it.
+The Liouvillian manuscript credits Srinivasan and gives a self-contained affine-witness proof in the case used. Its radius argument gives curvature vanishing outside a summable set of rational primes, as required by the form of Bost's theorem applied there.
 
 ## Further research-draft results
 

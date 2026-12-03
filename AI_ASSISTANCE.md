@@ -17,4 +17,4 @@ AI tools have also been used in parts of the repository for exploratory mathemat
 
 ## Research collection, 2 December 2026
 
-The additional proof drafts and research summaries in `research/` also contain substantive AI contributions to mathematical reasoning, proof formulation, literature triage and exposition. They are archival research materials, not independently refereed results. This update did not conduct a new independent proof audit. Existing manuscript-specific disclosures and editorial restrictions remain in force.
+The additional proof drafts and research summaries in `research/` also contain substantive AI contributions to mathematical reasoning, proof formulation, literature triage and exposition. They are archival research materials, not independently refereed results. The manuscript-specific disclosures give further detail.

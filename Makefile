@@ -1,5 +1,6 @@
 PYTHON ?= python3
 LATEXMK ?= latexmk
+BUILD_DIR ?= .build
 
 .PHONY: verify pdf checksums clean
 
@@ -9,10 +10,13 @@ verify:
 	$(PYTHON) verification/verify_checksums.py
 
 pdf:
-	cd paper && $(LATEXMK) -pdf -interaction=nonstopmode -halt-on-error main.tex
+	mkdir -p "$(BUILD_DIR)/paper" "$(BUILD_DIR)/liouvillian"
+	cd paper && $(LATEXMK) -pdf -interaction=nonstopmode -halt-on-error -outdir="$(abspath $(BUILD_DIR))/paper" main.tex
+	cd liouvillian && $(LATEXMK) -pdf -interaction=nonstopmode -halt-on-error -outdir="$(abspath $(BUILD_DIR))/liouvillian" main.tex
 
 checksums:
-	find . -type f ! -path './.git/*' ! -name 'SHA256SUMS' ! -name '*.aux' ! -name '*.bbl' ! -name '*.blg' ! -name '*.fdb_latexmk' ! -name '*.fls' ! -name '*.log' ! -name '*.out' ! -name '*.toc' ! -name '*.synctex.gz' -print0 | sort -z | xargs -0 sha256sum > SHA256SUMS
+	$(PYTHON) verification/verify_checksums.py --write
 
 clean:
-	cd paper && $(LATEXMK) -c
+	$(LATEXMK) -c -outdir="$(abspath $(BUILD_DIR))/paper" paper/main.tex
+	$(LATEXMK) -c -outdir="$(abspath $(BUILD_DIR))/liouvillian" liouvillian/main.tex

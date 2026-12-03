@@ -33,6 +33,6 @@ $$H_p(A)=C_p A\prod_{j=1}^{\lfloor p/6\rfloor}(A^2-9j^2).$$
 
 [文献对照](PRIOR_ART.md) | [中文审查](REVIEW_ZH.md) | [后续路线](RESEARCH_ROADMAP.md) | [AI 使用声明](AI_ASSISTANCE.md)
 
-执行 `make verify` 检查精确算术与文件完整性，执行 `make pdf` 重新编译论文。程序用于复核计算，所有素数的结论由论文中的证明给出。
+执行 `make verify` 检查精确算术与文件完整性，执行 `make pdf` 将两篇论文重新编译到 `.build/`，不改动仓库中已发布的 PDF。程序用于复核计算，所有素数的结论由论文中的证明给出。
 
 这是一项与 Litt #1 相关的**具体非线性微分方程族的完整结论**；原题允许任意普通有理 ODE，尚未因此解决。

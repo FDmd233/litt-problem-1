@@ -1,4 +1,4 @@
-# 独立审查记录（中文）
+# Painlevé II 论文数学核对（中文）
 
 日期：2026-11-23
 审查对象：`paper/main.tex` 与 `verification/verify_pii_obstruction.py`
@@ -32,25 +32,17 @@
 ## 文献与原创性边界
 
 - Murata (1985) 已分类 PII 的有理解；Freitag--Nagloo (2025) 明确回顾了 PII 的代数解分类：代数解只在整数参数出现，且唯一代数解为有理解。
-- Yablonskii--Vorob'ev 多项式的 \(t^3\) 支撑结构说明，经典有理解在 \(t=0\) 具有零 1-jet 恰好发生在参数属于 \(3\mathbb Z\) 的情形。因此，单独的“有限分母当且仅当参数属于 \(3\mathbb Z\)”不应作为本稿的原创性主张。
+- Yablonskii--Vorob'ev 多项式的 \(t^3\) 支撑结构说明，经典有理解在 \(t=0\) 具有零 1-jet 恰好发生在参数属于 \(3\mathbb Z\) 的情形。这确定的是代数解（有理解）的参数集合。Eisenstein 定理给出该集合上的有限分母性质；经典分类本身不能从解的超越性推出分母素数有无穷多个。本文的首障碍多项式补足这一方向，并在显式同余类上给出首坏下标和赋值。
 - Kaneko--Ochiai (2003) 已给出 Yablonskii--Vorob'ev 多项式系数公式，并研究其模素数约化；Roffelsen (2010) 已研究相关多项式的系数整除性质及根之间的关系。
 - 故不能把 Yablonskii--Vorob'ev 多项式、Painlevé II 的经典有理解或 Bäcklund 变换本身宣称为原创工具。
 - 本稿真正需要完成优先权确认的候选新内容是：对任意参数 \(A\) 的零初值形式族，给出所有 \(p>3\) 的完整首障碍多项式及其精确归一化常数；并为每个 \(A\in\mathbb Q\setminus3\mathbb Z\) 构造显式素数同余类，使首次坏系数和赋值都可确定。
 - 目前没有发现完全相同的公开公式，但文献优先权检索仍不可能仅凭有限网页搜索作最终保证。
 
-## 0.1.2 数学表述修订
-
-- 删除重复出现的 Lam--Litt 推论及重复标签 `cor:LL`；当前源码中该标签仅定义一次。
-- 将有限个坏素数处的截断函数明确设为 `\omega(p)=0`。由于常数项为零，这一选择满足该处的整性要求；有限个取值不影响 `\omega(p)/p\to\infty`。
-- 从修订后的 LaTeX 重新编译 PDF，并重新运行精确算术脚本与 SHA-256 清单检查。
-- 本轮是文稿与发布工程修订，不改变核心定理及其证明路线；仍未完成外部专家同行审查和全球优先权确认。
-
-
 ## 外部文献追加核对：Kaneko--Ochiai 模素数定理
 
 本轮重新查看了 Kaneko--Ochiai 原文。其 Theorem 3 给出 Yablonskii--Vorob'ev 多项式在指标 `mp+n` 下的模 `p` 约化公式；论文还给出最低次系数公式及固定系数相对于最低次系数的参数多项式规律。该结果与本文利用有理解作为 `H_p(A)` 的根直接相关，不能只用“研究对象不同”一语带过。
 
-当前可作出的稳妥结论是：Kaneko--Ochiai 的定理研究经典 Yablonskii--Vorob'ev 多项式的指标模 `p` 约化；本文的候选新定理是任意形式参数 `A` 的零初值系数族在首次坏下标处的完整障碍多项式。二者可能存在可转换关系。尚未完成从该文 Theorem 1--3 到本文 `H_p(A)` 的逐项归一化推导，因此不作“文献已排除等价结果”的断言。投稿前应完成这一项专门比较，最好请 Painlevé II 专家确认。
+当前可作出的稳妥结论是：Kaneko--Ochiai 的定理研究经典 Yablonskii--Vorob'ev 多项式的指标模 `p` 约化；本文的候选新定理是任意形式参数 `A` 的零初值系数族在首次坏下标处的完整障碍多项式。二者可能存在可转换关系。尚未完成从该文 Theorem 1--3 到本文 `H_p(A)` 的逐项归一化推导，因此不作“文献已排除等价结果”的断言。这种归一化比较仍未闭合。
 
 参考：M. Kaneko and H. Ochiai, *On coefficients of Yablonskii--Vorob'ev polynomials*, J. Math. Soc. Japan 55 (2003), 985--993, DOI 10.2969/jmsj/1191418760；原文公开 PDF：<https://www2.math.kyushu-u.ac.jp/~mkaneko/papers/29Yablonskii-Vorob'ev.pdf>。
 
@@ -64,28 +56,12 @@
 - 已存在的内部审计不能替代外部同行审查；后续数学创新性声明仍需审慎。
 
 
-## v0.2.0: new congruence theorem and mathematical audit
+## v0.2.0：同余判别
 
-For $A=a/b$ in lowest terms with $b\ge3$, the first-obstruction root
-condition at a prime $p=6r+c$, $c\in\{1,5\}$, is equivalent to the
-existence of integers $j,\ell$ satisfying
+设 $A=a/b$ 为既约分数，$b\ge3$，且素数 $p=6r+c$，其中 $c\in\{1,5\}$。首障碍消失等价于存在整数 $j,\ell$ 使
 
 $$3bj=a+\ell p,\qquad |a+\ell p|\le b(p-c)/2.$$
 
-For $p>2|a|+5b$, all possible lifts satisfy $|\ell|<b/2$:
-large $|\ell|$ are excluded by the size inequality, and the boundary
-$|\ell|=b/2$ is excluded for $b\ge4$ by coprimality.  The root condition
-therefore depends only on $p\bmod 3b$.  Counting the allowed lift
-integers gives separate formulas for $3\nmid a$ and $3\mid a$.
-The exceptional case $b=2$ has a boundary lift; the correct root
-condition is $p\equiv|a|\pmod6$ for primes $p>\max\{3,2|a|\}$.
+当 $p>2|a|+5b$ 时，大小不等式排除 $|\ell|>b/2$；当 $b$ 为偶数且 $b\ge4$ 时，互素条件排除边界 $|\ell|=b/2$。因此只需检查 $|\ell|<b/2$ 内的同余条件，结果仅依赖 $p\bmod3b$。按照 $3$ 是否整除 $a$ 分别计数，即得两条剩余类计数公式。$b=2$ 时需保留边界提升；当 $p>\max\{3,2|a|\}$ 时，首障碍恰在 $p\equiv|a|\pmod6$ 时消失。
 
-The new independent checker compares this class criterion with the
-original root condition across 106,415 parameter-prime instances,
-and verifies the class-cardinality formula for 1,198 reduced
-parameters with denominator at least 3.  All tests passed.  These
-checks corroborate the integer inequality and congruence branches;
-they are not substitutes for the stated proof.
-
-Reconciliation: manuscript, README, BibTeX, CFF, JSON metadata, release
-notes, CI workflow, and checksums must all use v0.2.0 before upload.
+精确脚本比较了 106,415 组素数与参数的同余判别和根条件，并核对了 1,198 个分母至少为 3 的既约参数的剩余类计数。自然密度是相对于素数集合的极限比例，由算术级数素数定理给出；有限计算不能替代证明。
