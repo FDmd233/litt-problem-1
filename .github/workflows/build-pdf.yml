@@ -49,6 +49,7 @@ jobs:
           compare_pdf 'paper/main.pdf' '.build/paper/main.pdf'
           compare_pdf 'liouvillian/main.pdf' '.build/liouvillian/main.pdf'
       - uses: actions/upload-artifact@v4
+        if: ${{ !cancelled() }}
         with:
           name: rebuilt-preprints
           path: |
